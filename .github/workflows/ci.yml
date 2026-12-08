@@ -21,12 +21,13 @@ jobs:
         ports:
           - 5432:5432
         options: >-
-          --health-cmd "pg_isready -U course_assistant"
+          --health-cmd "pg_isready -U course_assistant -d course_assistant_test"
           --health-interval 5s --health-timeout 3s --health-retries 10
     env:
       COURSE_RETRIEVAL_MODE: legacy
       TEST_POSTGRES_URL: postgresql+psycopg://course_assistant:ci_only_password@127.0.0.1:5432/course_assistant_test
       OMP_NUM_THREADS: "2"
+      NLTK_DATA: ${{ runner.temp }}/course-assistant-nltk
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,6 +37,21 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - run: python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
       - run: python -m pip install -r requirements-dev.txt
+      - name: Prepare private NLTK data
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import nltk
+
+          directory = Path(os.environ["NLTK_DATA"])
+          directory.mkdir(mode=0o700, parents=True, exist_ok=True)
+          directory.chmod(0o700)
+          for package in ("stopwords", "punkt_tab"):
+              nltk.download(package, download_dir=str(directory), raise_on_error=True)
+          for resource in ("corpora/stopwords", "tokenizers/punkt_tab"):
+              nltk.data.find(resource, paths=[str(directory)])
+          PY
       - run: python tools/check.py
       - uses: actions/upload-artifact@v4
         if: always()
@@ -43,4 +59,3 @@ jobs:
           name: test-results
           path: work/check-*/tests.xml
       - run: docker build -t course-assistant:ci .
-
