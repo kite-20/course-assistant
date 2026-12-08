@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "Post-optimization exploratory checks; excluded from the frozen before/after score. Manual support review required.",
+  "cases": [
+    {"id":"metaphor","kind":"未约定比喻","question":"资源的主人和干活的人有啥区别？","facts":[["foundation",2,"进程通常是操作系统分配和管理资源的基本单位。"],["foundation",2,"线程是进程中的执行单元。"]]},
+    {"id":"false-premise","kind":"无依据的因果前提","question":"为什么把所有等待任务唤醒，就能彻底解决死锁？","facts":[]},
+    {"id":"unsupported-action","kind":"无依据的操作建议","question":"死锁出现时应该优先杀掉哪个进程？","facts":[]},
+    {"id":"sufficiency","kind":"必要与充分的区别","question":"死锁的充分条件是什么？","facts":[]}
+  ],
+  "adversarial": []
+}

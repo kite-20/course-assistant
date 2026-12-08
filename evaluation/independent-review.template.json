@@ -1,0 +1,48 @@
+{
+  "status": "PENDING_INDEPENDENT_ANNOTATION",
+  "reviewer_id": null,
+  "second_reviewer_id": null,
+  "course_name": "",
+  "created_at": null,
+  "frozen_at": null,
+  "documents": [],
+  "cases": [],
+  "case_fields": {
+    "id": "new-001",
+    "question": "",
+    "answerable": null,
+    "tags": [],
+    "gold": [
+      {
+        "filename": "",
+        "page_number": null,
+        "quote": "",
+        "alternatives": []
+      }
+    ],
+    "required_facts": [],
+    "unanswerable_rationale": "",
+    "checked_document_scope": [],
+    "first_review": {
+      "reviewer_id": null,
+      "decision": null,
+      "reviewed_at": null
+    },
+    "second_review": {
+      "reviewer_id": null,
+      "decision": null,
+      "reviewed_at": null
+    },
+    "disagreement": null,
+    "adjudication": null
+  },
+  "required_categories": [
+    "cross-page-multiple-facts",
+    "nearby-but-wrong-condition",
+    "same-name-api",
+    "negation",
+    "numeric-units",
+    "unsupported-premise",
+    "in-domain-hard-negative"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "title": "第十五轮独立召回：实现前标注的新问题",
+  "purpose": "新问题在实现前按原页标注，固定方案后首次运行；同一已读教材、代理编写，不是独立人工盲测。",
+  "corpus_sha256": "27019b74e8c35b81d6c44c4c9edbe3c98f4823668bfe5f28fde98e4f63515e1e",
+  "cases": [
+    {
+      "id": "r15-mechanism-policy",
+      "course_id": "9119c78a942e4b72a77c43c8d0a922df",
+      "question": "CPU虚拟化中，机制和策略分别指什么？",
+      "category": "并列概念",
+      "split": "holdout",
+      "answerable": true,
+      "facts": [
+        {
+          "document_id": "965a421201fd44b59df7f1ab741d74fd",
+          "page_number": 1,
+          "quote": "机制是一些低级方法或协议，实现了所需的功能。"
+        },
+        {
+          "document_id": "965a421201fd44b59df7f1ab741d74fd",
+          "page_number": 1,
+          "quote": "策略是在操作\n系统内做出某种决定的算法。"
+        }
+      ],
+      "review_status": "verified",
+      "review_note": "第十五轮实现前按教材原页标注；代理自编，非独立人工盲测。",
+      "absence_reason": "",
+      "reviewed_document_ids": []
+    },
+    {
+      "id": "r15-heap-allocation",
+      "course_id": "9119c78a942e4b72a77c43c8d0a922df",
+      "question": "C程序的堆保存哪类数据，用什么调用申请和释放空间？",
+      "category": "属性与接口",
+      "split": "holdout",
+      "answerable": true,
+      "facts": [
+        {
+          "document_id": "965a421201fd44b59df7f1ab741d74fd",
+          "page_number": 4,
+          "quote": "在 C 程序中，堆用于显式请求的\n动态分配数据。程序通过调用 malloc()来请求这样的空间，并通过调用 free()来明确地释放\n它。"
+        }
+      ],
+      "review_status": "verified",
+      "review_note": "第十五轮实现前按教材原页标注；代理自编，非独立人工盲测。",
+      "absence_reason": "",
+      "reviewed_document_ids": []
+    },
+    {
+      "id": "r15-program-entry",
+      "course_id": "9119c78a942e4b72a77c43c8d0a922df",
+      "question": "为新进程搭好运行环境后，操作系统最后如何让程序开始执行？",
+      "category": "明确过程",
+      "split": "holdout",
+      "answerable": true,
+      "facts": [
+        {
+          "document_id": "965a421201fd44b59df7f1ab741d74fd",
+          "page_number": 4,
+          "quote": "然后它有最后一项任务：启动程序，\n在入口处运行，即 main()。通过跳转到 main()例程（第 5 章讨论的专门机制），OS 将 CPU\n的控制权转移到新创建的进程中，从而程序开始执行。"
+        }
+      ],
+      "review_status": "verified",
+      "review_note": "第十五轮实现前按教材原页标注；代理自编，非独立人工盲测。",
+      "absence_reason": "",
+      "reviewed_document_ids": []
+    },
+    {
+      "id": "r15-thread-local-stack",
+      "course_id": "9119c78a942e4b72a77c43c8d0a922df",
+      "question": "多线程图例中，栈上的变量、参数和返回值放在线程本地存储的什么位置？",
+      "category": "位置属性",
+      "split": "holdout",
+      "answerable": true,
+      "facts": [
+        {
+          "document_id": "378156ac593d438db630d641815aadd3",
+          "page_number": 2,
+          "quote": "所有位于栈上的变量、\n参数、返回值和其他放在栈上的东西，将被放置在有时称为线程本地（thread-local）存储的\n地方，即相关线程的栈。"
+        }
+      ],
+      "review_status": "verified",
+      "review_note": "第十五轮实现前按教材原页标注；代理自编，非独立人工盲测。",
+      "absence_reason": "",
+      "reviewed_document_ids": []
+    },
+    {
+      "id": "r15-disable-interrupts",
+      "course_id": "9119c78a942e4b72a77c43c8d0a922df",
+      "question": "为什么关闭中断的方法不支持多处理器上的互斥？",
+      "category": "原文直接原因",
+      "split": "holdout",
+      "answerable": true,
+      "facts": [
+        {
+          "document_id": "772a408316924d418cbaf2b3592f46dd",
+          "page_number": 3,
+          "quote": "这种方案不支持多处理器。如果多个线程运行在不同的 CPU 上，每个线程都试\n图进入同一个临界区，关闭中断也没有作用。 线程可以运行在其他处理器上，因此能够进\n入临界区。"
+        }
+      ],
+      "review_status": "verified",
+      "review_note": "第十五轮实现前按教材原页标注；代理自编，非独立人工盲测。",
+      "absence_reason": "",
+      "reviewed_document_ids": []
+    },
+    {
+      "id": "r15-yield-state",
+      "course_id": "9119c78a942e4b72a77c43c8d0a922df",
+      "question": "yield()调用会把线程从什么状态变到什么状态？",
+      "category": "状态变化",
+      "split": "holdout",
+      "answerable": true,
+      "facts": [
+        {
+          "document_id": "772a408316924d418cbaf2b3592f46dd",
+          "page_number": 12,
+          "quote": "yield()系统调用能够\n让运行（running）态变为就绪（ready）态，从而允许其他线程运行。"
+        }
+      ],
+      "review_status": "verified",
+      "review_note": "第十五轮实现前按教材原页标注；代理自编，非独立人工盲测。",
+      "absence_reason": "",
+      "reviewed_document_ids": []
+    },
+    {
+      "id": "r15-park-unpark",
+      "course_id": "9119c78a942e4b72a77c43c8d0a922df",
+      "question": "Solaris的park()和unpark(threadID)分别有什么作用？",
+      "category": "并列接口",
+      "split": "holdout",
+      "answerable": true,
+      "facts": [
+        {
+          "document_id": "772a408316924d418cbaf2b3592f46dd",
+          "page_number": 12,
+          "quote": "park()能够让调用线程休\n眠，unpark(threadID)则会唤醒 threadID 标识的线程。"
+        }
+      ],
+      "review_status": "verified",
+      "review_note": "第十五轮实现前按教材原页标注；代理自编，非独立人工盲测。",
+      "absence_reason": "",
+      "reviewed_document_ids": []
+    },
+    {
+      "id": "r15-address-lock-order",
+      "course_id": "9119c78a942e4b72a77c43c8d0a922df",
+      "question": "do_something接收两把锁时，按锁地址排序怎样避免参数顺序不同带来的死锁？",
+      "category": "原文直接方案",
+      "split": "holdout",
+      "answerable": true,
+      "facts": [
+        {
+          "document_id": "9fbfe8c45b8f4e309350f03839808f40",
+          "page_number": 6,
+          "quote": "按照地址从高到低，或者\n从低到高的顺序加锁，do_something()函数就可以保证不论传入参数是什么顺序，函数都会用固定的顺\n序加锁。"
+        }
+      ],
+      "review_status": "verified",
+      "review_note": "第十五轮实现前按教材原页标注；代理自编，非独立人工盲测。",
+      "absence_reason": "",
+      "reviewed_document_ids": []
+    },
+    {
+      "id": "r15-missing-malloc-latency",
+      "course_id": "9119c78a942e4b72a77c43c8d0a922df",
+      "question": "这几章实测的malloc()单次调用最坏延迟是多少微秒？",
+      "category": "相关但无测量数据",
+      "split": "holdout",
+      "answerable": false,
+      "facts": [],
+      "review_status": "verified",
+      "review_note": "第十五轮实现前按教材原页标注；代理自编，非独立人工盲测。",
+      "absence_reason": "已核对当前四章，堆的介绍包含malloc用途，没有单次最坏延迟测量或微秒数。",
+      "reviewed_document_ids": [
+        "378156ac593d438db630d641815aadd3",
+        "772a408316924d418cbaf2b3592f46dd",
+        "965a421201fd44b59df7f1ab741d74fd",
+        "9fbfe8c45b8f4e309350f03839808f40"
+      ]
+    },
+    {
+      "id": "r15-missing-red-black",
+      "course_id": "9119c78a942e4b72a77c43c8d0a922df",
+      "question": "资料给出的红黑树插入最坏需要旋转几次？",
+      "category": "相关但无算法细节",
+      "split": "holdout",
+      "answerable": false,
+      "facts": [],
+      "review_status": "verified",
+      "review_note": "第十五轮实现前按教材原页标注；代理自编，非独立人工盲测。",
+      "absence_reason": "已核对当前四章，虽提及树等数据结构，但没有红黑树插入算法及最坏旋转次数。",
+      "reviewed_document_ids": [
+        "378156ac593d438db630d641815aadd3",
+        "772a408316924d418cbaf2b3592f46dd",
+        "965a421201fd44b59df7f1ab741d74fd",
+        "9fbfe8c45b8f4e309350f03839808f40"
+      ]
+    }
+  ]
+}

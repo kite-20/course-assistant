@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "title": "OSTEP第十三轮新问题冻结验收",
+  "purpose": "Agent-authored new questions frozen before round13 implementation. Same known textbook and overlapping topics; not an independent human blind evaluation. Never tune on these results while still claiming unseen acceptance.",
+  "cases": [
+    {
+      "id": "r13-program-counter",
+      "question": "进程的机器状态里，程序计数器PC告诉我们什么？",
+      "category": "直接属性",
+      "facts": [["04", 2, "程序计数器（Program Counter，PC）（有时称为指令指针，Instruction Pointer或IP）告诉我们程序当前正在执行哪个指令"]]
+    },
+    {
+      "id": "r13-process-api",
+      "question": "进程API里的销毁接口和等待接口各有什么用途？",
+      "category": "两个要点",
+      "facts": [
+        ["04", 2, "系统还提供了一个强制销毁进程的接口。"],
+        ["04", 2, "等待（wait）：有时等待进程停止运行是有用的，因此经常提供某种等待接口。"]
+      ]
+    },
+    {
+      "id": "r13-io-ready",
+      "question": "在Process0与Process1的I/O例子中，I/O完成时Process0被移回哪个状态？",
+      "category": "具体场景",
+      "facts": [["04", 5, "当Process1运行时，I/O完成，将Process0移回就绪状态。"]]
+    },
+    {
+      "id": "r13-stopped-registers",
+      "question": "一个进程停止时，资料说怎样保存和恢复它的寄存器？",
+      "category": "流程",
+      "facts": [["04", 6, "当一个进程停止时，它的寄存器将被保存到这个内存位置。通过恢复这些寄存器（将它们的值放回实际的物理寄存器中），操作系统可以恢复运行该进程。"]]
+    },
+    {
+      "id": "r13-pthread-join",
+      "question": "简单线程创建示例中，主程序调用pthread_join()是为了什么？",
+      "category": "接口用途",
+      "facts": [["26", 2, "主程序调用pthread_join()，等待特定线程完成。"]]
+    },
+    {
+      "id": "r13-atomic-interrupt",
+      "question": "硬件保证指令原子执行时，发生中断会留下指令的中间状态吗？",
+      "category": "否定和边界",
+      "facts": [["26", 8, "它不能在指令中间中断，因为这正是我们从硬件获得的保证：发生中断时，指令根本没有运行，或者运行完成，没有中间状态。"]]
+    },
+    {
+      "id": "r13-fetch-add",
+      "question": "获取并增加指令会返回什么，又怎样改变该地址的值？",
+      "category": "具体行为",
+      "facts": [["28", 10, "获取并增加（fetch-and-add）指令，它能原子地返回特定地址的旧值，并且让该值自增一。"]]
+    },
+    {
+      "id": "r13-futex-calls",
+      "question": "futex_wait(address, expected)在值相等与不等时分别怎样处理，futex_wake(address)做什么？",
+      "category": "条件完整性",
+      "facts": [["28", 14, "调用futex_wait(address, expected)时，如果address处的值等于expected，就会让调线程睡眠。否则，调用立刻返回。调用futex_wake(address)唤醒等待队列中的一个线程。"]]
+    },
+    {
+      "id": "r13-order-violation",
+      "question": "资料对违反顺序缺陷给出的正式定义是什么？",
+      "category": "直接定义",
+      "facts": [["32", 3, "违反顺序更正式的定义是：“两个内存访问的预期顺序被打破了（即A应该在B之前执行，但是实际运行中却不是这个顺序）”"]]
+    },
+    {
+      "id": "r13-livelock",
+      "question": "trylock反复重试的例子中，为什么系统一直运行却没有进展被叫作活锁？",
+      "category": "明示因果",
+      "facts": [["32", 7, "两个线程有可能一直重复这一序列，又同时都抢锁失败。这种情况下，系统一直在运行这段代码（因此不是死锁），但是又不会有进展，因此名为活锁。"]]
+    },
+    {
+      "id": "r13-missing-futex-timeout",
+      "question": "Linux 6.8的futex_wait默认超时是多少毫秒？",
+      "category": "相关但无答案",
+      "facts": [],
+      "absence_reason": "四章只概述futex等待与唤醒，没有给出Linux 6.8的默认超时毫秒值或该版本参数。"
+    },
+    {
+      "id": "r13-missing-benchmark",
+      "question": "资料实测的ticket锁每秒能处理多少次加锁请求？",
+      "category": "相关但无答案",
+      "facts": [],
+      "absence_reason": "四章介绍ticket锁的操作和公平性，但没有提供实测每秒加锁请求数量、具体硬件或对应性能实验数据，不能根据算法描述编造吞吐量。"
+    },
+    {
+      "id": "r13-unrelated-eclipse",
+      "question": "日食发生时太阳、地球和月球的位置关系是什么？",
+      "category": "完全无关",
+      "facts": [],
+      "absence_reason": "四章只讨论操作系统进程、并发、锁和并发缺陷，不包含日食或天体位置的知识。"
+    }
+  ]
+}

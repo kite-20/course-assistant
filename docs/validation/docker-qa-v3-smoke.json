@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "health": "ok",
+  "pdf_pages": 3,
+  "upload_and_extraction": true,
+  "physical_page_preview": true,
+  "download_hash_equal": true,
+  "duplicate_rejected": true,
+  "invalid_top_k_rejected": true,
+  "missing_course_rejected": true,
+  "scope": "New application code on local preinstalled runtime; no fresh dependency-install claim.",
+  "image": "course-assistant:qa-v3",
+  "image_id": "sha256:b3225d7c16e34ef4e83dfaeb43ffe94bd0c152fbb9bbdbefe72be74e2489d28d",
+  "user": "courseapp (10001)",
+  "pip_check": "PASS",
+  "runtime_source_hashes_equal": true,
+  "base": "Existing locally installed and previously verified course-assistant:qa-v2 runtime",
+  "full_dockerfile_rebuild": "BLOCKED: Docker Hub base-image metadata connection timed out"
+}

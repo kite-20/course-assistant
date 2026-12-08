@@ -1,0 +1,955 @@
+{
+  "status": "COMPLETE",
+  "created_at": "2026-12-06T12:06:38.868779+00:00",
+  "split": "development",
+  "suite_sha256": "304555c26cf4819d2a72bf10c62372c7d06472789379c36e4d302b60f0ce9471",
+  "baseline_details_sha256": "d006fd10e4783b1fa3679b14974a2666ef123da1afe6ac37861f3e4f1b71dbc5",
+  "runtime_sha256": {
+    "app/answer_evidence.py": "dd55d791c510b6406c3222a29cf45a24779a3a517d2fab4aa820341e38c406fe",
+    "app/answer_requirements.py": "036554c198d2220ecc076612bd1d5ed186675ae5e62dfd8084789d863a630407",
+    "app/backups.py": "d4bdacda3dffdb337b07e94b1be7218b347bee286301cf426a1672669c2c4c79",
+    "app/exercises.py": "3db0c856413dcf5368aa6de1f930a04f370dd8249a9a9787dcb9f49d89778284",
+    "app/independent_retrieval.py": "f080510237283f4a3f611f755d9bb1eaeb75eb03bbcdcdfaa6534c4e81ca1cce",
+    "app/lexical_ranking.py": "3a0ec0e4466fdcb0215281c1a88a451442e7588ef0233dd1c70a4c238a971478",
+    "app/local_model.py": "b117b2238d5512c39d12ad204fcce5fc5470dce2748bd6bc37e4bed8247f8ebb",
+    "app/main.py": "f7447cbdd7aa5be14f135e636571820df014afbf131099cbdd5245093b9821a0",
+    "app/maintenance.py": "3e68656350bad207da11b7bac1d6a5bc1fe57c693e77a7ff1ebbfb43a9e2a156",
+    "app/mcp_server.py": "c5f80cdca6b5d3a6c74bd6617df047895156185149a460cac98eebe8aa755073",
+    "app/overview.py": "756a9003878f4cee4a5c42cc8e8183d46fd98ed71492045306c607ef19e7777f",
+    "app/pdf_tasks.py": "75bf31fd74c3190e70a75193e2ced05ad3a43ae9edb056c34fb0864807a9679b",
+    "app/qa.py": "4a8fa68633ea2b92fdecfa91f5f16c6873e0b391ae339811776ff2b020a9f3e3",
+    "app/retrieval.py": "72cf8ece0ad11a48f44afb2fc3851b83184e19f7174b5a4f2038b801e5ef61ba",
+    "app/review.py": "9e79770e2925aa9ef58fd6cf3fef62700723a46772eecb3900fb7456bd3e5726",
+    "app/search.py": "ab8c72a6d34ad9c9f2da35247a91cad4e236b98a9b7b8a237df8adea531316ca",
+    "app/storage.py": "be18a2b4955c97c3093815179751ce0d3b415e4313d7b8cde3c8228c704b1c26",
+    "app/text_tasks.py": "833039078a464849402182d3903d4be9a83e818db6fe5eea09ff2a828da84102",
+    "app/worker.py": "cf5fd47aff1688e5c579fb9493b399d4856446b24cdddf49bca7e52f72375e3e",
+    "app/__init__.py": "77a0baf88c81ace56b07624c6a223a1906fc28bab95cc406c9426d16b91f2100",
+    "app/rag/api.py": "868f510884c63970c6ef515c9d87ba13507be28d89510378bff7f42ef195c33f",
+    "app/rag/chunking.py": "c39870eab953a5db6a91eb5afff63e56534d67ca9fce2cf246520b41a878f765",
+    "app/rag/config.py": "b3d484b43b6c4f19956c4e10ee844ec65c72391572a29a06db75e796f1b3db29",
+    "app/rag/embedding.py": "98fe643cd02e366e94ede3591278bd616fe918e53a7ef8a50f47aba1536e19ca",
+    "app/rag/engine.py": "10642b5418b9252e5915840081d8a5969d9f1ad9c5db9f4b902485378c038ece",
+    "app/rag/ranking.py": "cc9817eae1e025bf2e8805314fe12bd1939eed35b0379306381f4b1cb142ecb7",
+    "app/rag/repository.py": "580d2b779b279cf0cb4062694c5fa96ac70e4331678f66ca556f772fc571dd16",
+    "app/rag/__init__.py": "26005d864d426ef15e086929cc083fdddfa8651c08a06db3dbb0ab7274494076",
+    "tools/evaluate_answer_revision.py": "0efec935b4417e5fc04b6cc020433511cda067c699e4d2b1f90960d8d2c95b1c"
+  },
+  "model": "qwen2:1.5b",
+  "embedding": {
+    "revision": null,
+    "sha256": "2638325386b17e3cd3e980928b7ce600a2b68744fa84f6c34fe302f711761c1a",
+    "dimension": 1024,
+    "max_seq_length": 512,
+    "normalization": "l2",
+    "query_prefix": "为这个句子生成表示以用于检索相关文章：",
+    "runtime": {
+      "torch": "2.15.0+cpu",
+      "transformers": "5.17.0",
+      "sentence-transformers": "6.1.0",
+      "numpy": "2.3.2"
+    }
+  },
+  "cached_vectors_reused": true,
+  "baseline_unchanged": true,
+  "baseline": {
+    "questions": 80,
+    "positive_questions": 64,
+    "gold_covered": 43,
+    "positive_refused": 3,
+    "negative_questions": 16,
+    "negative_refused": 16,
+    "negative_completed": 0,
+    "status_counts": {
+      "COMPLETE": 60,
+      "INSUFFICIENT": 19,
+      "FAILED": 1
+    },
+    "outcomes": {
+      "extractive_answer": 60,
+      "answer_scope_insufficient": 4,
+      "answer_validation_error": 1,
+      "retrieval_miss": 14,
+      "evidence_gap": 1
+    }
+  },
+  "candidate": {
+    "questions": 80,
+    "positive_questions": 64,
+    "gold_covered": 46,
+    "positive_refused": 5,
+    "negative_questions": 16,
+    "negative_refused": 16,
+    "negative_completed": 0,
+    "status_counts": {
+      "COMPLETE": 59,
+      "INSUFFICIENT": 21
+    },
+    "outcomes": {
+      "extractive_answer": 59,
+      "answer_scope_insufficient": 3,
+      "retrieval_miss": 17,
+      "evidence_gap": 1
+    }
+  },
+  "improved_ids": [
+    "real-033",
+    "real-034",
+    "real-074"
+  ],
+  "regressed_ids": [],
+  "seconds": 405.747,
+  "per_case": [
+    {
+      "id": "real-001",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-002",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-003",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-004",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-006",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-007",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-008",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": [
+        1
+      ]
+    },
+    {
+      "id": "real-009",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-011",
+      "answerable": true,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "answer_scope_insufficient",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-012",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-013",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": [
+        2
+      ]
+    },
+    {
+      "id": "real-014",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-016",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-017",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-018",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-019",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-021",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-022",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-023",
+      "answerable": true,
+      "baseline_status": "FAILED",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-024",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-026",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "real-027",
+      "answerable": true,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-028",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": [
+        1
+      ]
+    },
+    {
+      "id": "real-029",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-031",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-032",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-033",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-034",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-036",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-037",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-038",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-039",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": [
+        1
+      ]
+    },
+    {
+      "id": "real-041",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-042",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-043",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-044",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-046",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-047",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-048",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-049",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-051",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-052",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-053",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-054",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-056",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-057",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-058",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-059",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-061",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-062",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-063",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-064",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-066",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-067",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-068",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-069",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-071",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-072",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-073",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-074",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-076",
+      "answerable": true,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-077",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "real-078",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": false,
+      "status": "COMPLETE",
+      "covered": false,
+      "outcome": "extractive_answer",
+      "lexical_rescued": [
+        8
+      ]
+    },
+    {
+      "id": "real-079",
+      "answerable": true,
+      "baseline_status": "COMPLETE",
+      "baseline_covered": true,
+      "status": "COMPLETE",
+      "covered": true,
+      "outcome": "extractive_answer",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-001",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "answer_scope_insufficient",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-002",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-003",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "answer_scope_insufficient",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-004",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "evidence_gap",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-006",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-007",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-008",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-009",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-011",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-012",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-013",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-014",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-016",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-017",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-018",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    },
+    {
+      "id": "absent-019",
+      "answerable": false,
+      "baseline_status": "INSUFFICIENT",
+      "baseline_covered": false,
+      "status": "INSUFFICIENT",
+      "covered": false,
+      "outcome": "retrieval_miss",
+      "lexical_rescued": []
+    }
+  ],
+  "limitations": [
+    "Development comparison after failure inspection, not independent validation.",
+    "Gold coverage is exact labelled-source coverage, not human semantic correctness.",
+    "No new test split was run; independent human annotation remains pending.",
+    "Search ranking unchanged; QA scans 20 ranked candidates and retains at most six."
+  ],
+  "preceding_attempt": {
+    "candidate": {
+      "questions": 80,
+      "positive_questions": 64,
+      "gold_covered": 44,
+      "positive_refused": 5,
+      "negative_questions": 16,
+      "negative_refused": 16,
+      "negative_completed": 0,
+      "status_counts": {
+        "COMPLETE": 59,
+        "INSUFFICIENT": 21
+      },
+      "outcomes": {
+        "extractive_answer": 59,
+        "answer_scope_insufficient": 3,
+        "retrieval_miss": 17,
+        "evidence_gap": 1
+      }
+    },
+    "improved_ids": [
+      "real-033",
+      "real-034",
+      "real-074"
+    ],
+    "regressed_ids": [
+      "real-037",
+      "real-077"
+    ],
+    "change": "Expanded recall without preserving validated primary candidates",
+    "report_sha256": "1b97db3b6cb5027c34d03967b6e2232a47a7c7e8894e567cf7ab55ec3d660876"
+  }
+}

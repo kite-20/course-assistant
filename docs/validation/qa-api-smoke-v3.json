@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "transport": "actual HTTP",
+  "actual_model": "qwen2:1.5b",
+  "checks": [
+    {
+      "case": "formula",
+      "status": "COMPLETE",
+      "outcome": "extractive_answer",
+      "claims": 1,
+      "stale": false
+    },
+    {
+      "case": "absent",
+      "status": "INSUFFICIENT",
+      "outcome": "retrieval_miss",
+      "claims": 0,
+      "stale": false
+    }
+  ],
+  "citation_offsets_and_source_versions": "PASS",
+  "scope": "Two known-course smoke questions, not an accuracy benchmark."
+}

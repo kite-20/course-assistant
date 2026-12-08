@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "transport": "actual HTTP",
+  "actual_model": "qwen2:1.5b",
+  "isolated_copied_library": true,
+  "citation_offsets_and_versions": "PASS",
+  "checks": [
+    {
+      "case": "real-033",
+      "status": "COMPLETE",
+      "gold_covered": true,
+      "claims": 1,
+      "stale": false
+    },
+    {
+      "case": "real-034",
+      "status": "COMPLETE",
+      "gold_covered": true,
+      "claims": 1,
+      "stale": false
+    },
+    {
+      "case": "real-074",
+      "status": "COMPLETE",
+      "gold_covered": true,
+      "claims": 1,
+      "stale": false
+    },
+    {
+      "case": "missing-annotation",
+      "status": "INSUFFICIENT",
+      "gold_covered": false,
+      "claims": 0,
+      "stale": false
+    }
+  ],
+  "scope": "Three known development regressions and one missing-annotation smoke; not independent accuracy."
+}

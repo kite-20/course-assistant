@@ -1,0 +1,1235 @@
+{
+  "version": 1,
+  "purpose": "开发演示题集，知识短文与题目由开发代理编写，不是独立盲测，也不代表原简历成绩或600页真实课程库。",
+  "course_name": "混合检索开发演示",
+  "documents": [
+    {
+      "filename": "lesson-01.pdf",
+      "path": "pdfs/lesson-01.pdf",
+      "physical_pages": 4,
+      "sha256": "209f4a6248ae38661df8de00804b3f9936dbf1736554b1b1407559b90a010d0f"
+    },
+    {
+      "filename": "lesson-02.pdf",
+      "path": "pdfs/lesson-02.pdf",
+      "physical_pages": 4,
+      "sha256": "c8d4c7cedd88c82063f4d9f227dbe31cb592f0540b20bc31f8722f96b0f09e19"
+    },
+    {
+      "filename": "lesson-03.pdf",
+      "path": "pdfs/lesson-03.pdf",
+      "physical_pages": 4,
+      "sha256": "17cb3780d49b5e8972d58cda8d89f292a9e087696bbf9b453fb5b2b37abd2054"
+    },
+    {
+      "filename": "lesson-04.pdf",
+      "path": "pdfs/lesson-04.pdf",
+      "physical_pages": 4,
+      "sha256": "a776fdfbe9bfb54b1782a06ee602df6c9338bde64315d0a15ddba4a366b51d9f"
+    },
+    {
+      "filename": "lesson-05.pdf",
+      "path": "pdfs/lesson-05.pdf",
+      "physical_pages": 4,
+      "sha256": "5052bed963eb205810a49fad9cda22a00473dd44e247c8f3d3b81150fb042343"
+    },
+    {
+      "filename": "lesson-06.pdf",
+      "path": "pdfs/lesson-06.pdf",
+      "physical_pages": 4,
+      "sha256": "b6dec17cfeea73878c686f21b291ad3e4a9ff92017180df015ba8f85d2151698"
+    },
+    {
+      "filename": "lesson-07.pdf",
+      "path": "pdfs/lesson-07.pdf",
+      "physical_pages": 4,
+      "sha256": "a2478f5ecff875445ab4f338efdcf93a806dc9d81990659aa54aeb008e5feca5"
+    },
+    {
+      "filename": "lesson-08.pdf",
+      "path": "pdfs/lesson-08.pdf",
+      "physical_pages": 4,
+      "sha256": "45a565448adaff724168b339f128db9e463b9aefa5579c254799b728d71fb3a0"
+    },
+    {
+      "filename": "lesson-09.pdf",
+      "path": "pdfs/lesson-09.pdf",
+      "physical_pages": 4,
+      "sha256": "20907f6d4033169f35c4b16a8d709e2d50b29899bd2ee3813fce1a70affcc934"
+    },
+    {
+      "filename": "lesson-10.pdf",
+      "path": "pdfs/lesson-10.pdf",
+      "physical_pages": 4,
+      "sha256": "8522d4d0914b150c9f9f2e41c90c2f9caac4dbaab57dafc87338e9e9b24f90b2"
+    },
+    {
+      "filename": "lesson-11.pdf",
+      "path": "pdfs/lesson-11.pdf",
+      "physical_pages": 4,
+      "sha256": "fcc261f31c198525e897ccaa526e1bb85de2386f4a2d77d367a7d71f6b206a3d"
+    },
+    {
+      "filename": "lesson-12.pdf",
+      "path": "pdfs/lesson-12.pdf",
+      "physical_pages": 4,
+      "sha256": "fec14fb5273bf876ebed72954bc34a7fc0bdfd1d982b8490cdc0009234b229bf"
+    },
+    {
+      "filename": "lesson-13.pdf",
+      "path": "pdfs/lesson-13.pdf",
+      "physical_pages": 4,
+      "sha256": "84329af25bbaec831368089007e77b01a969a0d17be23d138d386dcd44347549"
+    },
+    {
+      "filename": "lesson-14.pdf",
+      "path": "pdfs/lesson-14.pdf",
+      "physical_pages": 4,
+      "sha256": "c667b19c4337af2a044154f580a7e1de86c8968fd928b17ae2a70469a5949f49"
+    },
+    {
+      "filename": "lesson-15.pdf",
+      "path": "pdfs/lesson-15.pdf",
+      "physical_pages": 4,
+      "sha256": "8269cf972ea33a2789164da4679502d6bc3cfec2b85b431f5d4c7c11d9448cc0"
+    },
+    {
+      "filename": "lesson-16.pdf",
+      "path": "pdfs/lesson-16.pdf",
+      "physical_pages": 4,
+      "sha256": "bc980612fa9fa38e5a9959658eaead5b46decf6524cebfb8e29007ef92669bf9"
+    },
+    {
+      "filename": "lesson-17.pdf",
+      "path": "pdfs/lesson-17.pdf",
+      "physical_pages": 4,
+      "sha256": "a18493d28c999fe142b19faff6a03829f2624df1c88c4d147483909beae889cd"
+    },
+    {
+      "filename": "lesson-18.pdf",
+      "path": "pdfs/lesson-18.pdf",
+      "physical_pages": 4,
+      "sha256": "c5ab0c5c079f05c81a7b9928a6473b2eb272f6f33bf44bf5ac2f1bfa1f9db540"
+    },
+    {
+      "filename": "lesson-19.pdf",
+      "path": "pdfs/lesson-19.pdf",
+      "physical_pages": 4,
+      "sha256": "f90e07b6982337936516827adb36b3ba82c9c6b25c8cafa681f4a67056abe652"
+    },
+    {
+      "filename": "lesson-20.pdf",
+      "path": "pdfs/lesson-20.pdf",
+      "physical_pages": 4,
+      "sha256": "ed8faca81aacf759082e4fc7337af7b560dc74e9b6f0f964a0f1ccb076743f0b"
+    }
+  ],
+  "cases": [
+    {
+      "id": "answerable-001",
+      "question": "进程在资源管理中是什么单位？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-01.pdf",
+          "page_number": 1,
+          "quote": "进程是资源分配与调度的基本单位，拥有独立的虚拟地址空间。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-002",
+      "question": "同一进程内的线程共享什么空间？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-01.pdf",
+          "page_number": 2,
+          "quote": "线程是进程中的执行单元，同一进程中的线程共享地址空间。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-003",
+      "question": "PCB保存哪些进程信息？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-01.pdf",
+          "page_number": 3,
+          "quote": "进程控制块（PCB）是保存进程标识、状态、程序计数器及寄存器现场的数据结构。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-004",
+      "question": "上下文切换要保存和恢复什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-01.pdf",
+          "page_number": 4,
+          "quote": "上下文切换是保存当前执行现场并恢复下一个任务现场的过程。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-005",
+      "question": "FCFS按什么顺序执行任务？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-02.pdf",
+          "page_number": 1,
+          "quote": "先来先服务（FCFS）按任务到达的先后顺序运行，长任务可能导致短任务等待。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-006",
+      "question": "SJF优先选择什么作业？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-02.pdf",
+          "page_number": 2,
+          "quote": "短作业优先（SJF）优先运行预估执行时间最短的作业，依赖运行时间估计。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-007",
+      "question": "RR在时间片耗尽后如何处理任务？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-02.pdf",
+          "page_number": 3,
+          "quote": "时间片轮转（RR）为就绪任务依次分配有限时间片，时间片用完后重新排队。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-008",
+      "question": "调度中的周转时间怎样计算？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-02.pdf",
+          "page_number": 4,
+          "quote": "周转时间是任务完成时刻减去到达时刻，包含等待和执行所花费的时间。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-009",
+      "question": "程序使用的虚拟地址需要如何转换？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-03.pdf",
+          "page_number": 1,
+          "quote": "虚拟地址是程序使用的逻辑地址，需要经地址转换映射到物理内存位置。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-010",
+      "question": "页表记录哪两类页面之间的映射？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-03.pdf",
+          "page_number": 2,
+          "quote": "页表是记录虚拟页到物理页框映射及访问权限等信息的数据结构。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-011",
+      "question": "TLB缓存的是什么结果？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-03.pdf",
+          "page_number": 3,
+          "quote": "快表（TLB）是缓存近期地址转换结果的硬件部件，用于减少页表访问开销。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-012",
+      "question": "什么情况下会出现缺页异常？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-03.pdf",
+          "page_number": 4,
+          "quote": "缺页异常是访问的虚拟页尚未驻留内存或映射不满足访问要求时触发的异常。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-013",
+      "question": "FIFO页面置换淘汰什么页面？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-04.pdf",
+          "page_number": 1,
+          "quote": "先进先出（FIFO）页面置换选择进入内存时间最早的页面作为淘汰对象。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-014",
+      "question": "LRU如何选择被淘汰页面？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-04.pdf",
+          "page_number": 2,
+          "quote": "最近最少使用（LRU）页面置换淘汰距离上次访问时间最久的页面。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-015",
+      "question": "时钟置换算法扫描页面的什么标记？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-04.pdf",
+          "page_number": 3,
+          "quote": "时钟置换通过循环扫描页面的访问位，为近期使用过的页面提供第二次机会。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-016",
+      "question": "内存管理中的工作集是什么集合？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-04.pdf",
+          "page_number": 4,
+          "quote": "工作集是进程在某一时间窗口内实际访问的页面集合。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-017",
+      "question": "临界区中的代码访问什么状态？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-05.pdf",
+          "page_number": 1,
+          "quote": "临界区是访问共享状态的代码片段，多个执行流并发进入可能造成数据竞争。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-018",
+      "question": "互斥锁限制多少执行流同时进入临界区？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-05.pdf",
+          "page_number": 2,
+          "quote": "互斥锁是保证同一时刻最多一个执行流进入受保护临界区的同步机制。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-019",
+      "question": "信号量通过什么操作管理计数？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-05.pdf",
+          "page_number": 3,
+          "quote": "信号量是通过原子的等待与释放操作管理计数的同步原语。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-020",
+      "question": "条件变量被唤醒后为什么还要检查条件？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-05.pdf",
+          "page_number": 4,
+          "quote": "条件变量是配合互斥锁等待某个共享状态条件的同步机制，唤醒后应重新检查条件。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-021",
+      "question": "死锁发生时任务之间如何等待？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-06.pdf",
+          "page_number": 1,
+          "quote": "死锁是多个任务相互等待对方持有的资源，导致相关任务都无法继续推进的状态。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-022",
+      "question": "死锁有哪些必要条件？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-06.pdf",
+          "page_number": 2,
+          "quote": "死锁的四个必要条件是互斥、占有且等待、不可剥夺、循环等待。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-023",
+      "question": "统一资源申请顺序破坏哪个死锁条件？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-06.pdf",
+          "page_number": 3,
+          "quote": "资源排序是要求任务按统一顺序申请资源的策略，可以破坏循环等待条件。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-024",
+      "question": "银行家算法分配资源前检查什么序列？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-06.pdf",
+          "page_number": 4,
+          "quote": "银行家算法通过模拟资源分配并检查系统是否存在安全序列来避免不安全分配。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-025",
+      "question": "inode保存哪些文件元数据？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-07.pdf",
+          "page_number": 1,
+          "quote": "索引节点（inode）保存文件类型、权限、大小及数据块位置等元数据。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-026",
+      "question": "文件系统目录建立什么映射？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-07.pdf",
+          "page_number": 2,
+          "quote": "目录是将文件名映射到文件标识或索引节点的组织结构。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-027",
+      "question": "硬链接与原文件共享什么节点？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-07.pdf",
+          "page_number": 3,
+          "quote": "硬链接是指向同一索引节点的另一个目录项，共享文件内容及链接计数。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-028",
+      "question": "预写日志在数据写回前先保存什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-07.pdf",
+          "page_number": 4,
+          "quote": "预写日志要求先持久化描述修改的日志，再按规则写回数据，以支持崩溃恢复。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-029",
+      "question": "TCP提供的服务是否保留消息边界？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-08.pdf",
+          "page_number": 1,
+          "quote": "传输控制协议（TCP）提供面向连接的可靠字节流服务，不保留应用消息边界。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-030",
+      "question": "UDP是否保证数据报送达和顺序？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-08.pdf",
+          "page_number": 2,
+          "quote": "用户数据报协议（UDP）提供无连接的数据报服务，不保证送达、顺序或去重。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-031",
+      "question": "IP层主要承担什么职责？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-08.pdf",
+          "page_number": 3,
+          "quote": "互联网协议（IP）负责数据包寻址与跨网络转发，采用尽力而为的交付方式。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-032",
+      "question": "RTT测量的是哪段时间？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-08.pdf",
+          "page_number": 4,
+          "quote": "往返时间（RTT）是数据发出到对应响应返回所经历的时间。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-033",
+      "question": "DNS用于解析什么信息？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-09.pdf",
+          "page_number": 1,
+          "quote": "域名系统（DNS）是将域名解析为地址等资源记录的分布式命名系统。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-034",
+      "question": "HTTP定义哪两类消息的语义？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-09.pdf",
+          "page_number": 2,
+          "quote": "超文本传输协议（HTTP）定义客户端和服务器交换请求与响应的语义。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-035",
+      "question": "HTTP缓存可用什么条件进行验证？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-09.pdf",
+          "page_number": 3,
+          "quote": "HTTP缓存验证使用实体标签或修改时间等条件，确认已有表示是否仍可复用。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-036",
+      "question": "HTTP中幂等请求的状态效果是什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-09.pdf",
+          "page_number": 4,
+          "quote": "幂等请求是多次执行与执行一次具有相同预期服务器状态效果的请求。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-037",
+      "question": "事务原子性如何处理部分修改？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-10.pdf",
+          "page_number": 1,
+          "quote": "事务原子性是事务中的修改作为一个整体提交或回滚，不保留部分提交的结果。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-038",
+      "question": "事务隔离性约束什么并发行为？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-10.pdf",
+          "page_number": 2,
+          "quote": "事务隔离性是对并发事务间可见性与相互干扰进行约束的性质。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-039",
+      "question": "事务提交后的持久性保证什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-10.pdf",
+          "page_number": 3,
+          "quote": "事务持久性是已经确认提交的修改在约定的故障模型下应能恢复的性质。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-040",
+      "question": "ACID分别代表哪四个特性？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-10.pdf",
+          "page_number": 4,
+          "quote": "ACID是原子性、一致性、隔离性、持久性四项事务特性的缩写。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-041",
+      "question": "B加树的叶子节点如何组织？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-11.pdf",
+          "page_number": 1,
+          "quote": "B加树是内部节点保存导航键、叶子节点保存数据项且通常有序相连的平衡搜索树。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-042",
+      "question": "联合索引的字段顺序影响什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-11.pdf",
+          "page_number": 2,
+          "quote": "联合索引是按多个字段的组合键建立的索引，其可用范围与键的排列顺序有关。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-043",
+      "question": "覆盖索引如何减少回表？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-11.pdf",
+          "page_number": 3,
+          "quote": "覆盖索引是查询所需的字段全部能够从索引中取得的访问方式。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-044",
+      "question": "数据库执行计划描述哪些内容？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-11.pdf",
+          "page_number": 4,
+          "quote": "执行计划是数据库优化器为查询选择的访问路径、连接顺序及执行算子的描述。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-045",
+      "question": "栈采用什么出入顺序？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-12.pdf",
+          "page_number": 1,
+          "quote": "栈是后进先出的线性数据结构，只在栈顶进行压入和弹出。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-046",
+      "question": "队列在哪里入队和出队？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-12.pdf",
+          "page_number": 2,
+          "quote": "队列是先进先出的线性数据结构，通常从队尾入队、队头出队。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-047",
+      "question": "哈希表为何需要冲突处理？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-12.pdf",
+          "page_number": 3,
+          "quote": "哈希表通过哈希函数将键映射到桶位置，需要处理不同键映射到同一位置的冲突。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-048",
+      "question": "二叉堆满足什么树形结构？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-12.pdf",
+          "page_number": 4,
+          "quote": "二叉堆是满足堆序关系的完全二叉树，可以高效取得当前最小或最大元素。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-049",
+      "question": "二分查找要求搜索空间具有什么性质？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-13.pdf",
+          "page_number": 1,
+          "quote": "二分查找是在有序搜索空间中反复排除一半候选项的查找方法。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-050",
+      "question": "广度优先搜索常用什么数据结构？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-13.pdf",
+          "page_number": 2,
+          "quote": "广度优先搜索按到起点的边数分层扩展顶点，常用队列维护待访问顶点。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-051",
+      "question": "深度优先搜索如何探索分支？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-13.pdf",
+          "page_number": 3,
+          "quote": "深度优先搜索沿当前路径尽可能深入，再回退探索其他分支。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-052",
+      "question": "动态规划如何复用子问题？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-13.pdf",
+          "page_number": 4,
+          "quote": "动态规划通过定义状态和转移关系，复用重叠子问题的解来求解整体问题。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-053",
+      "question": "条件概率P(A|B)以什么事件为已知条件？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-14.pdf",
+          "page_number": 1,
+          "quote": "条件概率P(A|B)是在事件B发生的条件下事件A发生的概率，要求P(B)大于零。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-054",
+      "question": "贝叶斯定理怎样用先验和观测更新概率？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-14.pdf",
+          "page_number": 2,
+          "quote": "贝叶斯公式是P(A|B)=P(B|A)P(A)/P(B)，用于结合先验与观测更新概率。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-055",
+      "question": "概率中的独立事件满足什么等式？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-14.pdf",
+          "page_number": 3,
+          "quote": "事件A与B独立是指P(A∩B)=P(A)P(B)，不能据此认为两个事件互斥。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-056",
+      "question": "离散随机变量的数学期望怎样计算？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-14.pdf",
+          "page_number": 4,
+          "quote": "离散随机变量的数学期望是各取值与其概率乘积的总和。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-057",
+      "question": "质能方程E=mc^2中能量等于什么乘积？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-15.pdf",
+          "page_number": 1,
+          "quote": "质能关系E=mc²说明静止能量等于静止质量与真空光速平方的乘积。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-058",
+      "question": "Euler formula把复指数与哪些函数联系起来？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-15.pdf",
+          "page_number": 2,
+          "quote": "欧拉公式e^(ix)=cos(x)+i sin(x)将复指数函数与三角函数联系起来。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-059",
+      "question": "Pythagorean theorem中的c是哪条边？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-15.pdf",
+          "page_number": 3,
+          "quote": "勾股定理a²+b²=c²适用于直角三角形，c表示斜边长度。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-060",
+      "question": "Shannon capacity公式关联哪些信道参数？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-15.pdf",
+          "page_number": 4,
+          "quote": "香农公式C=B log2(1+S/N)描述理想加性高斯白噪声信道容量与带宽及信噪比的关系。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-061",
+      "question": "TF-IDF结合了哪些统计信息？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-16.pdf",
+          "page_number": 1,
+          "quote": "词频逆文档频率（TF-IDF）结合词在当前文档中的频率和它在语料中的稀有程度进行加权。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-062",
+      "question": "BM25包含哪些词项统计因素？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-16.pdf",
+          "page_number": 2,
+          "quote": "BM25使用词频饱和、逆文档频率及文档长度归一化计算词项相关性分数。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-063",
+      "question": "RRF如何融合多个检索列表？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-16.pdf",
+          "page_number": 3,
+          "quote": "倒数排名融合（RRF）将多个检索列表中同一候选的1/(k+rank)相加，避免直接比较不同分数尺度。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-064",
+      "question": "归一化向量在FAISS中的内积等于什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-16.pdf",
+          "page_number": 4,
+          "quote": "FAISS是进行稠密向量相似度搜索的库，归一化向量的内积等于余弦相似度。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-065",
+      "question": "训练集主要用于拟合什么？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-17.pdf",
+          "page_number": 1,
+          "quote": "训练集是用于拟合模型参数的数据集合，应与最终测试集分离。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-066",
+      "question": "过拟合对未见数据有什么影响？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-17.pdf",
+          "page_number": 2,
+          "quote": "过拟合是模型对训练样本及噪声适应过强，导致对未见数据的泛化能力下降。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-067",
+      "question": "精确率的分母包含哪些预测？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-17.pdf",
+          "page_number": 3,
+          "quote": "精确率是预测为正的样本中真正为正的比例，计算为TP/(TP+FP)。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-068",
+      "question": "召回率的分母包含哪些真实样本？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-17.pdf",
+          "page_number": 4,
+          "quote": "召回率是所有真实正例中被正确预测为正的比例，计算为TP/(TP+FN)。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-069",
+      "question": "服务限流控制什么数量或速率？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-18.pdf",
+          "page_number": 1,
+          "quote": "限流是对单位时间请求数量或执行速率施加上限，以控制服务负载的机制。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-070",
+      "question": "令牌桶如何允许短时突发流量？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-18.pdf",
+          "page_number": 2,
+          "quote": "令牌桶按固定速率补充令牌，请求消耗令牌，桶容量允许一定规模的短时突发。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-071",
+      "question": "指数退避在连续失败时如何调整间隔？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-18.pdf",
+          "page_number": 3,
+          "quote": "指数退避重试是在连续失败时逐步增大重试间隔，通常加入随机抖动。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-072",
+      "question": "业务幂等键在重试中起什么作用？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-18.pdf",
+          "page_number": 4,
+          "quote": "幂等键是标识同一逻辑业务请求的稳定键，用于避免重试导致重复业务效果。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-073",
+      "question": "消息确认丢失后可能出现什么情况？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-19.pdf",
+          "page_number": 1,
+          "quote": "消息确认是接收方报告消息已达到约定处理阶段的机制，确认丢失仍可能引发重投。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-074",
+      "question": "至少一次投递要求消费者处理什么问题？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-19.pdf",
+          "page_number": 2,
+          "quote": "至少一次投递允许同一消息重复到达，消费者需要通过幂等处理避免重复业务效果。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-075",
+      "question": "Outbox如何保证业务修改与事件一致入库？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-19.pdf",
+          "page_number": 3,
+          "quote": "事务发件箱（Outbox）将业务修改和待发布事件写入同一个本地事务，再由后台发布。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-076",
+      "question": "消息系统消费位点用于什么恢复？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-19.pdf",
+          "page_number": 4,
+          "quote": "消费位点是记录消费者已处理到的日志位置，用于重启恢复和控制回放范围。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-077",
+      "question": "MCP向模型应用提供哪些能力？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-20.pdf",
+          "page_number": 1,
+          "quote": "模型上下文协议（MCP）以标准消息形式向模型应用提供工具、资源与提示等能力。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-078",
+      "question": "工具参数校验依据什么约束？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-20.pdf",
+          "page_number": 2,
+          "quote": "工具参数校验是依据声明的类型、范围与必填约束拒绝不合法调用的过程。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-079",
+      "question": "工具客户端超时是否意味着业务回滚？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-20.pdf",
+          "page_number": 3,
+          "quote": "工具超时是限制单次调用等待时长的机制，客户端超时不意味着服务端业务已经回滚。"
+        }
+      ]
+    },
+    {
+      "id": "answerable-080",
+      "question": "问答证据溯源需要保留哪些来源字段？",
+      "answerable": true,
+      "gold": [
+        {
+          "filename": "lesson-20.pdf",
+          "page_number": 4,
+          "quote": "证据溯源是将回答内容关联到课程、文档、物理页码及原文版本的过程。"
+        }
+      ]
+    },
+    {
+      "id": "unanswerable-001",
+      "question": "这门课的期末考试具体日期是哪一天？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-002",
+      "question": "授课教师的私人电话号码是多少？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-003",
+      "question": "这份资料规定的课程总学分是多少？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-004",
+      "question": "讲义中的进程调度实验截止日期是什么时候？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-005",
+      "question": "任课教师给出的操作系统期末原题是什么？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-006",
+      "question": "这个项目明年招聘岗位的工资是多少？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-007",
+      "question": "2028年世界杯冠军是哪支球队？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-008",
+      "question": "我的电脑明天会发生哪一种硬件故障？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-009",
+      "question": "请给出本课程未公开考试的标准答案。",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-010",
+      "question": "教材作者昨天午餐吃了什么？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-011",
+      "question": "老师指定的PCB结构体在源码第几行？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-012",
+      "question": "本课实验服务器的登录密码是什么？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-013",
+      "question": "课程的期末考试教室门牌号是什么？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-014",
+      "question": "这份课程对补交作业扣多少分？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-015",
+      "question": "本讲义要求的TCP重传超时固定为多少毫秒？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-016",
+      "question": "该资料中的数据库连接池最大连接数是多少？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-017",
+      "question": "本课程给定的银行家算法实验样例输出是多少？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-018",
+      "question": "老师给这门课设定的及格分数是多少？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-019",
+      "question": "这份课件的作者身份证号码是什么？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    },
+    {
+      "id": "unanswerable-020",
+      "question": "今天股票市场收盘指数是多少？",
+      "answerable": false,
+      "gold": [],
+      "absence_reason": "演示资料中没有课程安排、个人资料或题目要求的具体参数。"
+    }
+  ],
+  "counts": {
+    "documents": 20,
+    "physical_pages": 80,
+    "answerable": 80,
+    "unanswerable": 20
+  }
+}

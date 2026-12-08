@@ -1,0 +1,56 @@
+{
+  "title": "第十八轮：修改前冻结的新问法",
+  "purpose": "Known textbook, overlapping concepts, agent-authored before implementation. Not independent human blind evaluation.",
+  "cases": [
+    {
+      "id": "r18-free-lock-entry",
+      "question": "没有其他线程持有锁时，调用lock()能进入临界区吗？",
+      "category": "条件下的进入行为",
+      "facts": [["28", 1, "调用lock()尝试获取锁，如果没有其他线程持有锁（即它是可用的），该线程会获得锁，进入临界区。"]]
+    },
+    {
+      "id": "r18-unlock-state",
+      "question": "持有锁的线程调用unlock()后，锁状态怎样变化？",
+      "category": "状态转移",
+      "facts": [["28", 1, "锁的持有者一旦调用unlock()，锁就变成可用了。"]]
+    },
+    {
+      "id": "r18-failed-store-update",
+      "question": "条件式存储失败时是否更新值？",
+      "category": "明确否定",
+      "facts": [["28", 9, "失败时，返回0，并且不会更新值。"]]
+    },
+    {
+      "id": "r18-success-store-update",
+      "question": "条件式存储成功时是否更新值？",
+      "category": "明确肯定",
+      "facts": [["28", 9, "成功时，条件存储返回1，并将ptr指的值更新为value。"]]
+    },
+    {
+      "id": "r18-cas-return",
+      "question": "比较并交换检测到内存值与expected不相等时做什么，最终返回什么？",
+      "category": "条件与返回值",
+      "facts": [["28", 8, "否则，什么也不做。不论哪种情况，都返回该内存地址的实际值，让调用者能够知道执行是否成功。"]]
+    },
+    {
+      "id": "r18-fetch-add-result",
+      "question": "获取并增加指令怎样改变内存中的值，又返回哪一个值？",
+      "category": "动作与返回值",
+      "facts": [["28", 10, "它能原子地返回特定地址的旧值，并且让该值自增一。"]]
+    },
+    {
+      "id": "r18-missing-mutex-timeout",
+      "question": "Windows 12中pthread_mutex_lock()默认等待超时是多少毫秒？",
+      "category": "相关但无版本参数",
+      "facts": [],
+      "absence_reason": "当前四章未涉及Windows 12对应接口的默认超时毫秒数。"
+    },
+    {
+      "id": "r18-unrelated-mineral",
+      "question": "石英在莫氏硬度表中的硬度是多少？",
+      "category": "无关知识",
+      "facts": [],
+      "absence_reason": "当前四章没有矿物硬度或莫氏硬度表。"
+    }
+  ]
+}

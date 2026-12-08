@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "title": "请改为实际课程名称；路径仅作示例",
+  "documents": [
+    {
+      "course_name": "操作系统",
+      "path": "D:/你的课程资料/第一章.pdf",
+      "role": "evaluation"
+    },
+    {
+      "course_name": "操作系统",
+      "path": "D:/你的课程资料/第二章.pdf",
+      "role": "evaluation"
+    }
+  ]
+}

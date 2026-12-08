@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-11-16T08:22:06.628679+00:00",
+  "questions_file_sha256": "91614a6f03ed5a11fb523e10b3a6d1879a412a214943778beb9b24da84944c7b",
+  "suite_sha256": "9b62759ade7a41d64da0102ac3829c5dabd97da437f3f9e89dc3f25132b61392",
+  "spec_sha256": "64b3a5535e44703960fc8477110b125fd1049a44ff232ca00b048bac79d86302",
+  "corpus_sha256": "27019b74e8c35b81d6c44c4c9edbe3c98f4823668bfe5f28fde98e4f63515e1e",
+  "runtime_before_sha256": {
+    "app/retrieval.py": "9f1718eff54e1f65d3e8076ad8bf02bc052edd61c31b8862a11151b506d3d7bb",
+    "app/lexical_ranking.py": "3a0ec0e4466fdcb0215281c1a88a451442e7588ef0233dd1c70a4c238a971478",
+    "app/qa.py": "2314347c0ca893d8e2bf2300491012381e82017d319deb8b15473145ca89778d",
+    "app/local_model.py": "402fa8017d777fbbb8860c3311c08b78c5de8524c2ac72a05ffa81fd242e37da",
+    "tools/learning_evaluation.py": "e15a0edaf2674124bfaa518e3c80ac4ab10959af5e22e79c814fd6a2f0ef9c44"
+  },
+  "independent_retrieval_file_exists": false,
+  "retrieval_or_model_run_before_freeze": false,
+  "limits": "Known same textbook, agent-authored; not independent human blind evaluation.",
+  "protocol": "Seal fixed configuration before evaluation. No runtime or parameter tuning after new results."
+}

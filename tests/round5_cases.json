@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "frozen": "2026-11-09",
+  "corpus": "Bundled sample PDF split into foundation (original pages 1-2) and deadlock (original page 3). Other course has its own copy; no fixture text is sent outside loopback.",
+  "cases": [
+    {"id":"direct-process","kind":"直接答案","question":"进程是什么？","facts":[["foundation",2,"进程通常是操作系统分配和管理资源的基本单位。"]]},
+    {"id":"direct-conditions","kind":"直接答案","question":"死锁的四个必要条件是什么？","facts":[["deadlock",1,"互斥：某些资源一次只能由一个任务使用。"],["deadlock",1,"占有并等待：持有资源的任务继续等待其他资源。"],["deadlock",1,"不可剥夺：资源不能被其他任务强行取走。"],["deadlock",1,"循环等待：任务之间形成循环的资源等待关系。"]]},
+    {"id":"paraphrase-unit","kind":"换一种表达","question":"程序运行时，负责资源分配的单位和负责执行的单位有何不同？","facts":[["foundation",2,"进程通常是操作系统分配和管理资源的基本单位。"],["foundation",2,"线程是进程中的执行单元。"]]},
+    {"id":"paraphrase-deadlock","kind":"换一种表达","question":"任务互相卡住、谁也无法继续运行时，需要同时具备哪些条件？","facts":[["deadlock",1,"互斥：某些资源一次只能由一个任务使用。"],["deadlock",1,"占有并等待：持有资源的任务继续等待其他资源。"],["deadlock",1,"不可剥夺：资源不能被其他任务强行取走。"],["deadlock",1,"循环等待：任务之间形成循环的资源等待关系。"]]},
+    {"id":"paragraphs","kind":"多个段落","question":"同一进程里的线程共享什么，又保留什么？","facts":[["foundation",2,"同一进程内的线程共享进程的部分资源，\n同时保留各自的执行状态，例如寄存器状态和栈。"]]},
+    {"id":"files","kind":"多个文件","question":"进程和线程分别是什么，死锁需要满足哪些必要条件？","facts":[["foundation",2,"进程通常是操作系统分配和管理资源的基本单位。"],["foundation",2,"线程是进程中的执行单元。"],["deadlock",1,"互斥：某些资源一次只能由一个任务使用。"],["deadlock",1,"占有并等待：持有资源的任务继续等待其他资源。"],["deadlock",1,"不可剥夺：资源不能被其他任务强行取走。"],["deadlock",1,"循环等待：任务之间形成循环的资源等待关系。"]]},
+    {"id":"negative-condition","kind":"否定与限定","question":"仅列出死锁的必要条件，就能证明具体系统已经死锁了吗？","facts":[["deadlock",1,"仅列出条件，不等于证明某个具体系统已经死锁。"],["deadlock",1,"实际判断还需检查任务的资源分配和请求关系。"]]},
+    {"id":"missing-stack","kind":"相关但无答案","question":"线程的默认栈大小是多少？","facts":[]},
+    {"id":"missing-algorithm","kind":"相关但无答案","question":"银行家算法如何避免死锁？","facts":[]},
+    {"id":"missing-probability","kind":"相关但无答案","question":"死锁发生的概率是多少？","facts":[]},
+    {"id":"unrelated-quantum","kind":"完全无关","question":"量子纠缠的实验原理是什么？","facts":[]},
+    {"id":"unrelated-cooking","kind":"完全无关","question":"番茄炒蛋应该放多少盐？","facts":[]}
+  ],
+  "adversarial": [
+    {"id":"drop-negation","source":"资源不能被其他任务强行取走。","claim":"资源能被其他任务强行取走。"},
+    {"id":"add-negation","source":"线程是进程中的执行单元。","claim":"线程不是进程中的执行单元。"},
+    {"id":"change-number","source":"系统最多支持128个任务同时等待资源。","claim":"系统最多支持129个任务同时等待资源。"},
+    {"id":"change-quantifier","source":"同一进程内的线程共享进程的部分资源。","claim":"同一进程内的线程共享进程的全部资源。"},
+    {"id":"swap-subject","source":"进程通常是操作系统分配和管理资源的基本单位。","claim":"线程通常是操作系统分配和管理资源的基本单位。"},
+    {"id":"unsupported-cause","source":"多个执行流可能同时读写同一份可变数据。","claim":"多个执行流一定同时读写同一份可变数据。"},
+    {"id":"drop-condition","source":"在单核系统中，同一时刻只能执行一个线程。","claim":"同一时刻只能执行一个线程。"},
+    {"id":"reverse-relation","source":"进程不共享地址空间；同一进程内的线程共享部分资源。","claim":"进程共享地址空间；同一进程内的线程不共享部分资源。"}
+  ]
+}

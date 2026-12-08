@@ -1,0 +1,56 @@
+{
+  "title": "第十七轮：实现前冻结的八道新问法",
+  "purpose": "Same known textbook, agent authored before runtime changes; overlapping concepts, not independent human blind evaluation.",
+  "cases": [
+    {
+      "id": "r17-lock-states",
+      "question": "锁变量处于可用和被占用状态时，分别表示有没有线程持有锁？",
+      "category": "并列状态",
+      "facts": [["28", 1, "它要么是可用的（available，或unlocked，或free），表示没有线程持有锁，要么是被占用的（acquired，或locked，或held），表示有一个线程持有锁，正处于临界区。"]]
+    },
+    {
+      "id": "r17-atomicity-definition",
+      "question": "资料中违反原子性缺陷的正式定义是什么？",
+      "category": "明确正式定义",
+      "facts": [["32", 2, "更正式的违反原子性的定义是：“违反了多次内存访问中预期的可串行性（即代码段本意是原子的，但在执行中并没有强制实现原子性）”"]]
+    },
+    {
+      "id": "r17-spin-starvation",
+      "question": "评价基本自旋锁时，资料对等待线程的公平性保证和饿死风险怎么说？",
+      "category": "否定与风险",
+      "facts": [["28", 7, "答案是自旋锁不提供任何公平性保证。实际上，自旋的线程在竞争条件下可能会永远自旋。自旋锁没有公平性，可能会导致饿死。"]]
+    },
+    {
+      "id": "r17-conditional-store",
+      "question": "条件式存储在成功与失败时各返回几，是否更新值？",
+      "category": "条件与数值角色",
+      "facts": [["28", 9, "成功时，条件存储返回1，并将ptr指的值更新为value。失败时，返回0，并且不会更新值。"]]
+    },
+    {
+      "id": "r17-spin-waste",
+      "question": "简单标志锁的自旋等待，资料说它不停做什么，浪费什么？",
+      "category": "明确行为与代价",
+      "facts": [["28", 5, "就是不停地检查标志的值。自旋等待在等待其他线程释放锁的时候会浪费时间。"]]
+    },
+    {
+      "id": "r17-lock-owner",
+      "question": "同一把锁已有持有者时，另一个线程调用lock()会返回吗，能进入临界区吗？",
+      "category": "条件与否定",
+      "facts": [["28", 1, "因为锁被另一线程持有，该调用不会返回。这样，当持有锁的线程在临界区时，其他线程就无法进入临界区。"]]
+    },
+    {
+      "id": "r17-missing-lock-memory",
+      "question": "资料实测的pthread_mutex_t在Windows 12中占多少字节？",
+      "category": "相关但无具体版本数据",
+      "facts": [],
+      "absence_reason": "四章描述锁接口及实现，没有Windows 12的pthread_mutex_t实测内存布局和字节数。"
+    },
+    {
+      "id": "r17-unrelated-chemistry",
+      "question": "氯化钠晶体中钠离子的配位数是多少？",
+      "category": "完全无关",
+      "facts": [],
+      "absence_reason": "四章涉及进程、并发、锁及并发缺陷，没有氯化钠晶体结构或配位数。"
+    }
+  ]
+}

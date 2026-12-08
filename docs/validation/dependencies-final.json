@@ -1,0 +1,159 @@
+{
+  "source": "PyPI package-version JSON published vulnerability advisories",
+  "scope": "All direct pins and selected installed runtime dependencies; not the complete transitive closure.",
+  "network_errors": 0,
+  "affected_packages": 0,
+  "packages": [
+    {
+      "name": "Pillow",
+      "version": "13.0.0",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "SQLAlchemy",
+      "version": "2.0.42",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "faiss-cpu",
+      "version": "1.15.1",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "fastapi",
+      "version": "0.165.2",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "jieba",
+      "version": "0.42.1",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "llama-index-core",
+      "version": "0.14.26",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "mcp",
+      "version": "1.30.0",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.2",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "psutil",
+      "version": "7.0.0",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "psycopg",
+      "version": "3.3.9",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "pydantic",
+      "version": "2.11.7",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "pypdf",
+      "version": "7.2.0",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "python-multipart",
+      "version": "0.0.34",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "rank-bm25",
+      "version": "0.2.2",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "reportlab",
+      "version": "4.4.3",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "sentence-transformers",
+      "version": "6.1.0",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.23.2",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "torch",
+      "version": "2.15.0",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "transformers",
+      "version": "5.17.0",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "checked": true,
+      "advisories": []
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.32.0",
+      "checked": true,
+      "advisories": []
+    }
+  ],
+  "limitation": "No published advisory is not proof of absence of vulnerabilities."
+}

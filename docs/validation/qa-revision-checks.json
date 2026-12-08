@@ -1,0 +1,199 @@
+{
+  "status": "PASS_FOR_DECLARED_CHECKS",
+  "created_at": "2026-12-06T12:11:12.150503+00:00",
+  "windows_exported_source": {
+    "tests": 399,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "junit_sha256": "0af23daf0f5c71c91ea25e8d8ec7772ed6a71487b040ee0322d990e756c71cd1"
+  },
+  "linux_exported_source": {
+    "tests": 399,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "junit_sha256": "15d864feac999f95e279cd992d95d1761845855fa4a71fb49206c11b3476be7f"
+  },
+  "linux_environment": "Python 3.12, non-root, read-only frozen source mount, dedicated PostgreSQL",
+  "postgresql": "Dedicated Windows and Linux test databases; production not used by fixtures",
+  "tested_app_and_tests_sha256": {
+    "app/answer_evidence.py": "dd55d791c510b6406c3222a29cf45a24779a3a517d2fab4aa820341e38c406fe",
+    "app/answer_requirements.py": "036554c198d2220ecc076612bd1d5ed186675ae5e62dfd8084789d863a630407",
+    "app/backups.py": "d4bdacda3dffdb337b07e94b1be7218b347bee286301cf426a1672669c2c4c79",
+    "app/exercises.py": "3db0c856413dcf5368aa6de1f930a04f370dd8249a9a9787dcb9f49d89778284",
+    "app/independent_retrieval.py": "f080510237283f4a3f611f755d9bb1eaeb75eb03bbcdcdfaa6534c4e81ca1cce",
+    "app/lexical_ranking.py": "3a0ec0e4466fdcb0215281c1a88a451442e7588ef0233dd1c70a4c238a971478",
+    "app/local_model.py": "b117b2238d5512c39d12ad204fcce5fc5470dce2748bd6bc37e4bed8247f8ebb",
+    "app/main.py": "f7447cbdd7aa5be14f135e636571820df014afbf131099cbdd5245093b9821a0",
+    "app/maintenance.py": "3e68656350bad207da11b7bac1d6a5bc1fe57c693e77a7ff1ebbfb43a9e2a156",
+    "app/mcp_server.py": "c5f80cdca6b5d3a6c74bd6617df047895156185149a460cac98eebe8aa755073",
+    "app/overview.py": "756a9003878f4cee4a5c42cc8e8183d46fd98ed71492045306c607ef19e7777f",
+    "app/pdf_tasks.py": "75bf31fd74c3190e70a75193e2ced05ad3a43ae9edb056c34fb0864807a9679b",
+    "app/qa.py": "4a8fa68633ea2b92fdecfa91f5f16c6873e0b391ae339811776ff2b020a9f3e3",
+    "app/retrieval.py": "72cf8ece0ad11a48f44afb2fc3851b83184e19f7174b5a4f2038b801e5ef61ba",
+    "app/review.py": "9e79770e2925aa9ef58fd6cf3fef62700723a46772eecb3900fb7456bd3e5726",
+    "app/search.py": "ab8c72a6d34ad9c9f2da35247a91cad4e236b98a9b7b8a237df8adea531316ca",
+    "app/storage.py": "be18a2b4955c97c3093815179751ce0d3b415e4313d7b8cde3c8228c704b1c26",
+    "app/text_tasks.py": "833039078a464849402182d3903d4be9a83e818db6fe5eea09ff2a828da84102",
+    "app/worker.py": "cf5fd47aff1688e5c579fb9493b399d4856446b24cdddf49bca7e52f72375e3e",
+    "app/__init__.py": "77a0baf88c81ace56b07624c6a223a1906fc28bab95cc406c9426d16b91f2100",
+    "app/rag/api.py": "868f510884c63970c6ef515c9d87ba13507be28d89510378bff7f42ef195c33f",
+    "app/rag/chunking.py": "c39870eab953a5db6a91eb5afff63e56534d67ca9fce2cf246520b41a878f765",
+    "app/rag/config.py": "b3d484b43b6c4f19956c4e10ee844ec65c72391572a29a06db75e796f1b3db29",
+    "app/rag/embedding.py": "98fe643cd02e366e94ede3591278bd616fe918e53a7ef8a50f47aba1536e19ca",
+    "app/rag/engine.py": "10642b5418b9252e5915840081d8a5969d9f1ad9c5db9f4b902485378c038ece",
+    "app/rag/ranking.py": "cc9817eae1e025bf2e8805314fe12bd1939eed35b0379306381f4b1cb142ecb7",
+    "app/rag/repository.py": "580d2b779b279cf0cb4062694c5fa96ac70e4331678f66ca556f772fc571dd16",
+    "app/rag/__init__.py": "26005d864d426ef15e086929cc083fdddfa8651c08a06db3dbb0ab7274494076",
+    "tests/pdf_factory.py": "773d86f61149dbbd770e0653fe065aa337cf88af0b2af6812468bc89c61401f3",
+    "tests/test_answer_evaluation.py": "f675a5ba3226acebff5b5224e3bd7c6cb1b7a57f5c1af981e9fb5eb4f8147bf8",
+    "tests/test_answer_revision.py": "0c3c4e0ce1fd9e8ed95a9c5bd8254704e07210233ea25219fc090b66ab9ce780",
+    "tests/test_backups.py": "c2ecb9103d4b9fffe8795bf84afc03af0aa280cb004988ae1854b3ef4f747bf3",
+    "tests/test_evidence_shapes.py": "7162103e5617972ab495e33f1db0a7a961a5d745d4e56e09a493354d0c1a8c02",
+    "tests/test_exercises.py": "94837e575d0390cd63c5870c59d721a927026bf930898d1421c1339b3276faa7",
+    "tests/test_hybrid_backend.py": "aad884b4ba3339cbd53e5a3b22c8b5dd8f4d8cd015f9c8f0180c2bbe5e7a1b11",
+    "tests/test_independent_review.py": "3170cf897c3a88783c820b33b033799203b48656a1f5f7fae8027c7c87688ef5",
+    "tests/test_learning_evaluation.py": "e63a228b40874858538a3487f125f376d921615df4f6b5bd5acd7976ebf4aa2f",
+    "tests/test_library.py": "769555692a1058cd4657f5606cd5b3da0ad95d5b00b2b3f772150dd1899a666a",
+    "tests/test_overview.py": "e4668577f9617ae0adf675909a25f9626ed33fb34c2d0f55e45d5109b3423de7",
+    "tests/test_public_corpus.py": "b5b8cd65e239def4a81d6c497c27a0961c42ec273d32bdca735f4f4ea7db1ece",
+    "tests/test_qa.py": "a81f24e2a41ec8319f5008eb4a71010b14f6896456d22068d3f5ee96f23b3841",
+    "tests/test_qa_quality.py": "7f21c5302bdd8efb1eb59dc63669d9a6c70756e1c02c0fb326de246a3eafb104",
+    "tests/test_real_corpus_workflow.py": "ece22c948446a2e28923f9061d23b3267ef6f1e6c751c289218c7794b8f86c94",
+    "tests/test_release_workflow.py": "a5190f72dd7225a14afb8ea65f3404dd7e809c4b2cd23cfebd6ca6d105596e52",
+    "tests/test_retrieval_revision.py": "08188bc7db3a5f29ec9bb4fa3c8086ff74873cdd6857ce0db8116ac1f269b0cf",
+    "tests/test_review.py": "355b0806f98ccd005e8eb9d584acd139912b1fba32f7229f7ba5a661522cf004",
+    "tests/test_round13_selection.py": "254167b6288a55aa41ac94b4ad081f11290197671495165b7329618cbd8d96d9",
+    "tests/test_round14_evaluation.py": "96fe9065aed361ec3848da91a8ae7f64cf91827c2c5a69935c049874a6f822ac",
+    "tests/test_round14_ranking.py": "d9c46d7ea411d22a28a794b81897fad0168087e1a4112dde53029083a56e5720",
+    "tests/test_round15_evaluation.py": "34d664cd4f0be044a74dbbf3fc65ef1387f17251e37a1d2f7c61de5a649dac85",
+    "tests/test_round15_recall.py": "21b4815298391f41b991624c347fdad9c15e400a55290a89ca740dcb98464e35",
+    "tests/test_round16_evaluation.py": "0070e7ace3c792fd4ba90a21a95d705ca9ac536f17a5f08bd67e7f6eeadca9fd",
+    "tests/test_round17_evaluation.py": "f0c41bb232ddccd05a9eed8648aca81aab2803510abf9235b886b237446771e0",
+    "tests/test_round17_support.py": "697ddbcf1c63582c5ad5f9752bd7ee63eebe0b824e7608b92acdc63d550ae590",
+    "tests/test_round18_support.py": "bcdeb844f73a76c03aa23a8d8fd8c5ed31e651096242916a3e892a1086ad7a0a",
+    "tests/test_search.py": "7a276e54d006a3a56b5ae24ee3fac8fd1a056624f638964db722862650954314",
+    "tests/test_text_extraction.py": "3baaadca5514ed524c62d9fcac7d0f9319accc9c6db65e52b32c6d174bc0d61b",
+    "tests/__init__.py": "9642ea7bbf52b536d874b71b4b19b62d63f3ef3438b499aac83e0874967fb30b"
+  },
+  "evaluated_runtime_matches_current_source": true,
+  "browser_empty_library": {
+    "status": "PASS",
+    "initial_library_empty": true,
+    "isolated_sqlite": true,
+    "browser": {
+      "status": "PASS",
+      "modes": {
+        "vector": 5,
+        "bm25": 3,
+        "rrf": 5,
+        "hybrid": 5
+      },
+      "widths": [
+        1440,
+        768,
+        390
+      ],
+      "citationPhysicalPage": 2,
+      "courseSwitchClearsEvidence": true,
+      "errors": []
+    }
+  },
+  "actual_model_http": {
+    "status": "PASS",
+    "transport": "actual HTTP",
+    "actual_model": "qwen2:1.5b",
+    "checks": [
+      {
+        "case": "formula",
+        "status": "COMPLETE",
+        "outcome": "extractive_answer",
+        "claims": 1,
+        "stale": false
+      },
+      {
+        "case": "absent",
+        "status": "INSUFFICIENT",
+        "outcome": "retrieval_miss",
+        "claims": 0,
+        "stale": false
+      }
+    ],
+    "citation_offsets_and_source_versions": "PASS",
+    "scope": "Two known-course smoke questions, not an accuracy benchmark."
+  },
+  "new_evidence_http_regressions": {
+    "status": "PASS",
+    "transport": "actual HTTP",
+    "actual_model": "qwen2:1.5b",
+    "isolated_copied_library": true,
+    "citation_offsets_and_versions": "PASS",
+    "checks": [
+      {
+        "case": "real-033",
+        "status": "COMPLETE",
+        "gold_covered": true,
+        "claims": 1,
+        "stale": false
+      },
+      {
+        "case": "real-034",
+        "status": "COMPLETE",
+        "gold_covered": true,
+        "claims": 1,
+        "stale": false
+      },
+      {
+        "case": "real-074",
+        "status": "COMPLETE",
+        "gold_covered": true,
+        "claims": 1,
+        "stale": false
+      },
+      {
+        "case": "missing-annotation",
+        "status": "INSUFFICIENT",
+        "gold_covered": false,
+        "claims": 0,
+        "stale": false
+      }
+    ],
+    "scope": "Three known development regressions and one missing-annotation smoke; not independent accuracy."
+  },
+  "docker_runtime": {
+    "status": "PASS",
+    "health": "ok",
+    "pdf_pages": 3,
+    "upload_and_extraction": true,
+    "physical_page_preview": true,
+    "download_hash_equal": true,
+    "duplicate_rejected": true,
+    "invalid_top_k_rejected": true,
+    "missing_course_rejected": true,
+    "scope": "New application code on local preinstalled runtime; no fresh dependency-install claim.",
+    "image": "course-assistant:qa-v3",
+    "image_id": "sha256:b3225d7c16e34ef4e83dfaeb43ffe94bd0c152fbb9bbdbefe72be74e2489d28d",
+    "user": "courseapp (10001)",
+    "pip_check": "PASS",
+    "runtime_source_hashes_equal": true,
+    "base": "Existing locally installed and previously verified course-assistant:qa-v2 runtime",
+    "full_dockerfile_rebuild": "BLOCKED: Docker Hub base-image metadata connection timed out"
+  },
+  "course_originals": {
+    "status": "PASS",
+    "files": 45,
+    "pages": 2404.0,
+    "bytes": 134167555.0,
+    "originals_sha256_unchanged": true,
+    "originals_size_and_last_write_unchanged": true,
+    "copies_equal_originals": true,
+    "verification_performed_no_writes": true
+  },
+  "qa_report_sha256": "8ba065a60ea2ad950dc7979833331b10effd5c1cd5798c1788afa8480ebd044d",
+  "independent_review_tool": "Metadata completeness, source fingerprint and non-overwrite checks tested",
+  "independent_human_review": "Pending; empty template is rejected",
+  "fresh_dockerfile_build": "Blocked by Docker Hub base-image metadata connection timeout",
+  "github": "Not published; remote Actions not run",
+  "scope": "Development improvement and declared local checks; no independent accuracy claim"
+}

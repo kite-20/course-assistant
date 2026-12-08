@@ -1,0 +1,176 @@
+{
+  "created_at": "2026-12-06T10:41:19.811873+00:00",
+  "windows_regression": {
+    "tests": 356,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 263.05,
+    "junit_sha256": "4b6f4501fa32bd5943d1355bf9d50524133d4297756c37fe871bd1f33e942587"
+  },
+  "linux_container_regression": {
+    "tests": 356,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 242.306,
+    "junit_sha256": "01a578e68adc8ce6b1e92b513240bfa3e1184871936c9390448c1f662e7b47df"
+  },
+  "browser": {
+    "status": "PASS",
+    "modes": {
+      "vector": 5,
+      "bm25": 3,
+      "rrf": 5,
+      "hybrid": 5
+    },
+    "widths": [
+      1440,
+      768,
+      390
+    ],
+    "citationPhysicalPage": 2,
+    "courseSwitchClearsEvidence": true,
+    "errors": []
+  },
+  "docker_http": {
+    "status": "PASS",
+    "health": "ok",
+    "pdf_pages": 3,
+    "upload_and_extraction": true,
+    "physical_page_preview": true,
+    "download_hash_equal": true,
+    "duplicate_rejected": true,
+    "invalid_top_k_rejected": true,
+    "missing_course_rejected": true,
+    "scope": "Real HTTP and PDF processing; semantic retrieval is tested separately."
+  },
+  "docker_user": "10001 (non-root)",
+  "docker_pip_check": "PASS",
+  "docker_build": {
+    "image": "course-assistant:interview",
+    "base_override": "docker.m.daocloud.io/library/python:3.12-slim",
+    "note": "Default Docker Hub timed out during validation; build used PYTHON_IMAGE override."
+  },
+  "mcp_stdio": {
+    "protocol": "2025-11-25",
+    "tools": [
+      "list_courses",
+      "search_course",
+      "ask_course",
+      "get_question",
+      "generate_exercises"
+    ],
+    "invalid_parameters_rejected": true,
+    "real_tool_calls": "PASS"
+  },
+  "mcp_http": {
+    "protocol": "2025-11-25",
+    "result": "PASS"
+  },
+  "load": {
+    "status": "PASS",
+    "requests": 24,
+    "client_concurrency": 8,
+    "http_counts": {
+      "200": 2,
+      "429": 22
+    },
+    "p50_ms": 41.11,
+    "p95_ms": 653.4595999999987,
+    "cross_course_leaks": 0,
+    "unexpected_http": 0,
+    "scope": "24 local warm-index requests; bounded rejection is expected. Not a capacity claim."
+  },
+  "local_sources": {
+    "status": "PASS",
+    "files": 45,
+    "pages": 2404.0,
+    "bytes": 134167555.0,
+    "originals_sha256_unchanged": true,
+    "originals_size_and_last_write_unchanged": true,
+    "copies_equal_originals": true,
+    "verification_performed_no_writes": true
+  },
+  "imported_local_materials": {
+    "status": "PASS",
+    "documents": 45,
+    "physical_pages": 2404,
+    "source_hashes_matched": true,
+    "failed_pages": 0,
+    "courses": [
+      {
+        "name": "操作系统",
+        "documents": 4,
+        "physical_pages": 170.0,
+        "failed_pages": 0
+      },
+      {
+        "name": "设计模式",
+        "documents": 4,
+        "physical_pages": 224.0,
+        "failed_pages": 0
+      },
+      {
+        "name": "Java Web",
+        "documents": 17,
+        "physical_pages": 867.0,
+        "failed_pages": 0
+      },
+      {
+        "name": "Spring Boot",
+        "documents": 4,
+        "physical_pages": 740.0,
+        "failed_pages": 0
+      },
+      {
+        "name": "Spring / Spring MVC / MyBatis",
+        "documents": 16,
+        "physical_pages": 403.0,
+        "failed_pages": 0
+      }
+    ]
+  },
+  "persisted_index_restart": {
+    "status": "PASS",
+    "real_process_restart": true,
+    "post_restart_index_cache": "database",
+    "chunks": 248,
+    "sources": 5,
+    "embedding_fingerprint_equal": true,
+    "source_revision_equal": true,
+    "ranked_chunks_and_pages_equal": true,
+    "ranking_score_tolerance": 1e-06
+  },
+  "clean_source_empty_library_preview": {
+    "status": "PASS",
+    "initial_library_empty": true,
+    "isolated_sqlite": true,
+    "browser": {
+      "status": "PASS",
+      "modes": {
+        "vector": 5,
+        "bm25": 3,
+        "rrf": 5,
+        "hybrid": 5
+      },
+      "widths": [
+        1440,
+        768,
+        390
+      ],
+      "citationPhysicalPage": 2,
+      "courseSwitchClearsEvidence": true,
+      "errors": []
+    }
+  },
+  "dependencies": {
+    "source": "PyPI package-version JSON published vulnerability advisories",
+    "scope": "All direct pins and selected installed runtime dependencies; not the complete transitive closure.",
+    "network_errors": 0,
+    "affected_packages": 0,
+    "limitation": "No published advisory is not proof of absence of vulnerabilities."
+  },
+  "github_actions": "Configured; not run on GitHub.",
+  "publication": "Source snapshot prepared locally; no repository has been published."
+}
