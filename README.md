@@ -21,7 +21,7 @@ Python / FastAPI / LlamaIndex / SentenceTransformers / FAISS / BM25 / SQLAlchemy
 后续问答改进、开发集配对结果与本版验证见 [问答改进记录](docs/qa-improvement.md)。旧版 100 题成绩作为基线保留，本版开发集成绩与旧保留集成绩分别报告。
 
 
-当前公开版本调整了文档与运行工具路径，应用中的检索、候选选择、提示词和评分逻辑保持 QA v3 实现。版本区别与复核记录见 [公开版本说明](docs/public-version.md)。发布与演示步骤见 [GitHub 发布指南](docs/github-release.md)。
+
 
 ## 快速启动
 
@@ -145,4 +145,4 @@ python tools/evaluate_local.py --suite path/to/suite.json --data work/real-eval 
 
 该项目适合单用户、单进程、本机使用，不含账户权限、OCR、多副本高可用或多轮 Agent 规划。首次 CPU 索引较慢，不能将小规模本机测试宣传为线上容量。依赖审计只覆盖报告声明的范围。
 
-结构与权衡见 [技术结构](docs/architecture.md)，演示与面试讲解见 [面试指南](docs/interview-guide.md)。第三方资产说明见 `THIRD_PARTY.md`；仓库未选择开源许可证，发布前应确认原代码和资料的授权。
+
