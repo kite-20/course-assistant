@@ -1,0 +1,15 @@
+.venv
+data
+__pycache__
+.pytest_cache
+*.zip
+.env
+docs/legacy
+course_materials
+work
+tests
+evaluation
+docs/validation
+.git
+node_modules
+*.log
