@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b50">
+  <title>知页 · 课程资料库</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/vendor/lucide.min.js" defer></script>
+  <script src="/static/app.js" defer></script>
+  <script src="/static/qa.js" defer></script>
+  <script src="/static/retrieval.js" defer></script>
+  <script src="/static/exercises.js" defer></script>
+  <script src="/static/review.js" defer></script>
+  <script src="/static/overview.js" defer></script>
+  <script src="/static/backups.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="知页首页">
+        <span class="brand-symbol"><i data-lucide="book-open"></i></span>
+        <span><strong>知页</strong><small>课程资料库</small></span>
+      </a>
+      <div class="workspace-label"><i data-lucide="library"></i><span>我的学习空间</span></div>
+      <div class="sidebar-heading">
+        <span>我的课程 <span id="course-count" class="count-label">0</span></span>
+        <button class="icon-button" id="add-course-side" title="创建课程" aria-label="创建课程"><i data-lucide="plus"></i></button>
+      </div>
+      <nav id="course-list" class="course-list" aria-label="课程列表"></nav>
+      <div class="sidebar-bottom">
+        <span class="local-indicator"></span><span>本机资料库</span>
+        <span class="version">v1.0</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="breadcrumb"><i data-lucide="layers-2"></i><span>学习空间</span><span class="slash">/</span><strong>课程资料</strong></div>
+        <button id="open-backups" class="text-button backup-entry"><i data-lucide="archive-restore"></i><span>备份与恢复</span></button>
+      </header>
+
+      <div class="content">
+        <div class="page-heading">
+          <div><p class="eyebrow">我的资料库</p><h1 id="page-title">课程资料</h1></div>
+          <div class="heading-actions">
+            <button class="button secondary" id="add-course-main"><i data-lucide="plus"></i><span>创建课程</span></button>
+            <button class="button primary" id="upload-main" disabled><i data-lucide="upload"></i><span>上传 PDF</span></button>
+          </div>
+        </div>
+
+        <div id="connection-error" class="connection-error" role="alert" hidden></div>
+
+        <section class="stats" aria-label="课程统计">
+          <div class="stat"><span class="stat-icon green"><i data-lucide="files"></i></span><div><span class="stat-label">课程资料</span><div><strong id="stat-documents">0</strong><span class="unit">份</span></div></div></div>
+          <div class="stat"><span class="stat-icon blue"><i data-lucide="file-check-2"></i></span><div><span class="stat-label">可预览</span><div><strong id="stat-ready">0</strong><span class="unit">份</span></div></div></div>
+          <div class="stat"><span class="stat-icon gold"><i data-lucide="book-open"></i></span><div><span class="stat-label">资料页数</span><div><strong id="stat-pages">0</strong><span class="unit">页</span></div></div></div>
+        </section>
+
+        <div id="library-workspace" class="library-workspace">
+          <section class="document-section" aria-label="课程文件">
+            <div class="section-heading"><div><h2>课程资料 <span id="document-count" class="count-label">0</span></h2></div><button id="refresh" class="icon-button" title="刷新文件状态" aria-label="刷新文件状态"><i data-lucide="refresh-cw"></i></button></div>
+            <div class="library-tabs" role="tablist" aria-label="资料视图">
+              <button id="tab-overview" role="tab" aria-selected="false" aria-controls="overview-view" data-library="overview" tabindex="-1"><i data-lucide="layout-dashboard"></i>学习概览</button>
+              <button id="tab-files" role="tab" aria-selected="true" aria-controls="files-view" data-library="files"><i data-lucide="files"></i>文件列表</button>
+              <button id="tab-search" role="tab" aria-selected="false" aria-controls="body-search-view" data-library="search" tabindex="-1"><i data-lucide="search"></i>正文搜索</button>
+              <button id="tab-qa" role="tab" aria-selected="false" aria-controls="qa-view" data-library="qa" tabindex="-1"><i data-lucide="messages-square"></i>课程问答</button>
+              <button id="tab-retrieval" role="tab" aria-selected="false" aria-controls="retrieval-view" data-library="retrieval" tabindex="-1"><i data-lucide="list-filter"></i>证据检索</button>
+              <button id="tab-exercises" role="tab" aria-selected="false" aria-controls="exercises-view" data-library="exercises" tabindex="-1"><i data-lucide="notebook-pen"></i>填空自测</button>
+              <button id="tab-review" role="tab" aria-selected="false" aria-controls="review-view" data-library="review" tabindex="-1"><i data-lucide="bookmark-check"></i>待复习</button>
+            </div>
+            <div id="overview-view" role="tabpanel" aria-labelledby="tab-overview" hidden>
+              <p id="overview-error" class="qa-notice error" role="alert" hidden></p>
+              <button id="overview-retry" class="button secondary compact" hidden><i data-lucide="refresh-cw"></i>重新读取</button>
+              <div id="overview-content" aria-live="polite"></div>
+            </div>
+            <div id="files-view" role="tabpanel" aria-labelledby="tab-files">
+            <div class="file-toolbar">
+              <label class="search"><i data-lucide="search"></i><input id="search" type="search" placeholder="筛选文件名" aria-label="搜索文件名" autocomplete="off"></label>
+              <select id="status-filter" aria-label="筛选文件状态"><option value="ALL">全部状态</option><option value="READY">可预览</option><option value="PENDING">处理中</option><option value="FAILED">处理失败</option><option value="TEXT_FAILED">文字提取失败</option><option value="NO_TEXT">无可提取文字</option></select>
+            </div>
+            <div class="file-table-head"><span>文件名称</span><span>状态</span><span class="date-column">上传日期</span><span></span></div>
+            <div id="document-list" class="document-list" aria-live="polite"></div>
+            <div id="empty-state" class="empty-state" hidden></div>
+            <div id="list-footer" class="list-footer"></div>
+            </div>
+            <div id="body-search-view" role="tabpanel" aria-labelledby="tab-search" hidden>
+              <form id="body-search-form" class="body-search-form" role="search" aria-label="课程正文搜索">
+                <label class="search"><i data-lucide="text-search"></i><input id="body-query" type="search" maxlength="80" placeholder="输入正文关键词" aria-label="正文关键词" autocomplete="off"></label>
+                <button id="body-search-submit" class="icon-button search-submit" type="submit" title="搜索正文" aria-label="搜索正文"><i data-lucide="arrow-right"></i></button>
+              </form>
+              <div id="search-coverage" class="search-coverage" role="status"></div>
+              <p id="search-summary" class="search-summary" role="status">输入正文关键词</p>
+              <div id="body-results" class="body-results" aria-live="polite"></div>
+              <div id="search-empty" class="search-empty" hidden></div>
+              <button id="search-retry" class="button secondary compact" hidden><i data-lucide="rotate-ccw"></i>重试搜索</button>
+              <nav id="search-pagination" class="search-pagination" aria-label="搜索结果翻页" hidden>
+                <button id="search-previous" class="icon-button" title="上一页结果" aria-label="上一页结果"><i data-lucide="chevron-left"></i></button>
+                <span id="search-page-label"></span>
+                <button id="search-next" class="icon-button" title="下一页结果" aria-label="下一页结果"><i data-lucide="chevron-right"></i></button>
+              </nav>
+            </div>
+            <div id="retrieval-view" role="tabpanel" aria-labelledby="tab-retrieval" hidden>
+              <form id="retrieval-form" class="qa-form">
+                <label class="field-label" for="retrieval-question">检索问题</label>
+                <textarea id="retrieval-question" rows="2" minlength="2" maxlength="300" required placeholder="PCB 保存哪些信息？"></textarea>
+                <div class="retrieval-controls">
+                  <label>检索方式<select id="retrieval-mode"><option value="hybrid">混合检索</option><option value="vector">纯向量</option><option value="bm25">BM25</option><option value="rrf">RRF 融合</option></select></label>
+                  <label>结果数量<input id="retrieval-k" type="number" min="1" max="20" value="5" required></label>
+                  <button id="retrieval-submit" class="button primary" type="submit"><i data-lucide="search"></i>检索</button>
+                </div>
+              </form>
+              <p id="retrieval-error" class="qa-notice error" role="alert" hidden></p>
+              <div id="retrieval-summary" class="search-summary" role="status"></div>
+              <div id="retrieval-results" aria-live="polite"></div>
+            </div>
+            <div id="qa-view" role="tabpanel" aria-labelledby="tab-qa" hidden>
+              <div class="qa-model-line"><span class="local-indicator"></span><span>本机模型 · qwen2:1.5b</span></div>
+              <p id="qa-model-error" class="qa-notice error" role="status" hidden></p>
+              <form id="qa-form" class="qa-form">
+                <label class="field-label" for="qa-question">你的问题</label>
+                <textarea id="qa-question" rows="3" minlength="2" maxlength="300" placeholder="进程和线程有什么区别？" required></textarea>
+                <p id="qa-form-error" class="qa-notice error" role="alert" hidden></p>
+                <div class="qa-form-actions"><span id="qa-input-count">0 / 300</span><button id="qa-submit" class="button primary" type="submit"><i data-lucide="arrow-up"></i>提问</button></div>
+              </form>
+              <div class="qa-history-line"><label for="qa-history">最近问答</label><select id="qa-history" aria-label="选择最近问答"><option value="">还没有问答</option></select></div>
+              <p id="qa-network-error" class="qa-notice error" role="alert" hidden></p>
+              <button id="qa-reload" class="button secondary compact" hidden><i data-lucide="refresh-cw"></i>重新连接</button>
+              <div id="qa-result" class="qa-result" aria-live="polite">
+                <p class="qa-empty">还没有问答</p>
+              </div>
+            </div>
+            <div id="exercises-view" role="tabpanel" aria-labelledby="tab-exercises" hidden>
+              <form id="exercise-generate" class="exercise-generate">
+                <div class="exercise-source-field"><label class="field-label" for="exercise-document">出题资料</label><select id="exercise-document" required aria-label="出题资料"><option value="">请选择 PDF</option></select></div>
+                <div class="exercise-count-field"><label class="field-label" for="exercise-count">题目数量</label><input id="exercise-count" class="text-input" type="number" min="1" max="20" step="1" value="5" required></div>
+                <button id="exercise-create" class="button primary" type="submit"><i data-lucide="plus"></i><span>生成练习</span></button>
+              </form>
+              <div id="exercise-availability" class="search-coverage" role="status"></div>
+              <p id="exercise-error" class="qa-notice error" role="alert" hidden></p>
+              <button id="exercise-reload" class="button secondary compact" hidden><i data-lucide="refresh-cw"></i>重新连接</button>
+              <div class="qa-history-line"><label for="exercise-history">练习记录</label><select id="exercise-history" aria-label="选择练习记录"><option value="">还没有练习</option></select></div>
+              <div id="exercise-result" class="exercise-result" aria-live="polite"><p class="qa-empty">还没有练习</p></div>
+            </div>
+            <div id="review-view" role="tabpanel" aria-labelledby="tab-review" hidden>
+              <div class="review-filters">
+                <label><span class="field-label">资料</span><select id="review-document" aria-label="按资料筛选待复习"><option value="">全部资料</option></select></label>
+                <label><span class="field-label">复习状态</span><select id="review-status" aria-label="按复习状态筛选"><option value="ACTIVE">列表中的题</option><option value="PENDING">继续复习</option><option value="MASTERED">暂时掌握</option><option value="REMOVED">已移出</option><option value="ALL">全部记录</option></select></label>
+              </div>
+              <p id="review-error" class="qa-notice error" role="alert" hidden></p>
+              <button id="review-reload" class="button secondary compact" hidden><i data-lucide="refresh-cw"></i>重新连接</button>
+              <div class="review-selection-line"><span id="review-count" role="status">还没有待复习题</span><button id="review-start" class="button primary compact" disabled><i data-lucide="pencil-line"></i>开始自测 <span id="review-selected-count">0</span></button></div>
+              <div id="review-list" class="review-list"></div>
+              <div id="review-detail" hidden></div>
+              <div class="qa-history-line"><label for="review-session-history">复习自测记录</label><select id="review-session-history" aria-label="选择复习自测记录"><option value="">还没有复习自测</option></select></div>
+              <div id="review-session" aria-live="polite"></div>
+            </div>
+          </section>
+
+          <aside id="preview-panel" class="preview-panel" aria-label="PDF 原文预览" hidden>
+            <div class="preview-heading"><h2><i data-lucide="scan-text"></i>原文预览</h2><button id="close-preview" class="icon-button" title="关闭预览" aria-label="关闭预览"><i data-lucide="x"></i></button></div>
+            <div class="preview-file"><span class="pdf-tag">PDF</span><div><strong id="preview-name"></strong><small id="preview-meta"></small></div></div>
+            <div class="extraction-strip">
+              <div class="extraction-status-line"><span id="extraction-status" class="status-badge"></span><span id="extraction-counts"></span><button id="extract-text" class="button secondary compact"><i data-lucide="scan-text"></i><span>提取文字</span></button></div>
+              <progress id="extraction-progress" value="0" max="1" aria-label="文字提取进度" hidden></progress>
+              <p id="extraction-notice" class="extraction-notice" hidden></p>
+            </div>
+            <div class="preview-tabs" role="tablist" aria-label="阅读视图">
+              <button id="tab-original" role="tab" aria-selected="true" aria-controls="original-view" data-view="original"><i data-lucide="file-image"></i>原文</button>
+              <button id="tab-text" role="tab" aria-selected="false" aria-controls="text-view" data-view="text" tabindex="-1"><i data-lucide="text"></i>文字</button>
+              <button id="tab-compare" role="tab" aria-selected="false" aria-controls="comparison-body" data-view="compare" tabindex="-1"><i data-lucide="columns-2"></i>对照</button>
+            </div>
+            <div class="preview-toolbar">
+              <div class="page-controls">
+                <button id="previous-page" class="icon-button small" title="上一页" aria-label="上一页"><i data-lucide="chevron-left"></i></button>
+                <label><input id="page-number" type="number" value="1" min="1" aria-label="预览页码"><span id="page-total">/ 1</span></label>
+                <button id="next-page" class="icon-button small" title="下一页" aria-label="下一页"><i data-lucide="chevron-right"></i></button>
+              </div>
+              <div class="preview-actions">
+                <a id="open-original" class="icon-button small" title="在新页面打开原文件" aria-label="在新页面打开原文件" target="_blank" rel="noopener"><i data-lucide="external-link"></i></a>
+                <a id="download-original" class="icon-button small" title="下载原文件" aria-label="下载原文件"><i data-lucide="download"></i></a>
+              </div>
+            </div>
+            <div id="comparison-body" class="comparison-body">
+              <section id="original-view" role="tabpanel" aria-labelledby="tab-original">
+                <div class="zoom-toolbar" aria-label="预览缩放">
+                  <button id="zoom-out" class="icon-button small" title="缩小原文" aria-label="缩小原文"><i data-lucide="minus"></i></button>
+                  <button id="zoom-reset" class="zoom-reset" title="恢复适合宽度" aria-label="恢复适合宽度">100%</button>
+                  <button id="zoom-in" class="icon-button small" title="放大原文" aria-label="放大原文"><i data-lucide="plus"></i></button>
+                </div>
+                <div id="preview-canvas" class="preview-canvas">
+                  <div id="preview-loading" class="preview-message"><span class="spinner"></span><span>正在载入原文</span></div>
+                  <img id="page-image" alt="" hidden>
+                  <div id="preview-error" class="preview-message" role="status" hidden><i data-lucide="file-warning"></i><p></p><button id="retry-preview" class="button secondary compact">重新加载</button></div>
+                </div>
+              </section>
+              <section id="text-view" class="text-view" role="tabpanel" aria-labelledby="tab-text" hidden>
+                <div class="text-toolbar"><span id="text-page-label">第 1 页文字</span><button id="copy-text" class="icon-button small" title="复制本页文字" aria-label="复制本页文字" disabled><i data-lucide="copy"></i></button></div>
+                <div id="text-page-content" class="text-page-content" aria-live="polite">
+                  <pre id="extracted-text" class="extracted-text" hidden></pre>
+                  <div id="text-message" class="text-message"><i data-lucide="scan-text"></i><p id="text-message-title"></p><small id="text-message-detail"></small><button id="retry-text-load" class="button secondary compact" hidden>重新加载文字</button></div>
+                </div>
+                <div id="text-source" class="text-source"></div>
+              </section>
+            </div>
+            <div class="preview-footer"><span class="local-indicator"></span><span>原始 PDF · <span id="physical-page">第 1 页</span></span></div>
+          </aside>
+        </div>
+        <footer class="content-footer"><i data-lucide="folder-lock"></i><span>本地学习空间</span><span class="footer-dot">·</span><span id="storage-total">0 份资料</span></footer>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="course-dialog" class="modal">
+    <form id="course-form">
+      <div class="modal-heading"><h2>创建课程</h2><button type="button" class="icon-button" data-close="course-dialog" title="关闭" aria-label="关闭创建课程"><i data-lucide="x"></i></button></div>
+      <div class="modal-body"><label class="field-label" for="course-name">课程名称</label><input class="text-input" id="course-name" name="name" maxlength="60" placeholder="例如：操作系统" required autocomplete="off"><p id="course-error" class="field-error" role="alert" hidden></p></div>
+      <div class="modal-footer"><button class="button secondary" type="button" data-close="course-dialog">取消</button><button class="button primary" id="course-submit" type="submit">创建课程</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="upload-dialog" class="modal upload-modal">
+    <div class="modal-heading"><div><h2>上传资料</h2><p id="upload-course-name"></p></div><button id="close-upload" class="icon-button" title="关闭" aria-label="关闭上传窗口"><i data-lucide="x"></i></button></div>
+    <div class="modal-body">
+      <input id="file-input" type="file" accept=".pdf,application/pdf" multiple hidden>
+      <button id="drop-zone" class="drop-zone" type="button"><span class="upload-symbol"><i data-lucide="cloud-upload"></i></span><strong>选择 PDF 或拖到这里</strong><span>每份不超过 50 MB · 最多 1000 页</span></button>
+      <div id="upload-queue" class="upload-queue" aria-live="polite"></div>
+    </div>
+    <div class="modal-footer"><span id="upload-summary" class="muted"></span><button id="start-upload" class="button primary" disabled><i data-lucide="upload"></i><span>开始上传</span></button></div>
+  </dialog>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+  <dialog id="backup-dialog" class="modal backup-modal">
+    <div class="modal-heading"><h2>备份与恢复</h2><button id="close-backups" class="icon-button" title="关闭" aria-label="关闭备份与恢复"><i data-lucide="x"></i></button></div>
+    <div class="modal-body">
+      <section class="backup-section">
+        <h3>导出整个资料库</h3>
+        <p>包含全部课程、原始 PDF、按页文字、问答、练习、草稿、待复习状态和历史作答。模型与预览缓存不打包。</p>
+        <button id="create-backup" class="button secondary"><i data-lucide="archive"></i>生成完整备份</button>
+        <div id="backup-export-result" hidden></div>
+      </section>
+      <section class="backup-section">
+        <h3>检查并恢复备份</h3>
+        <p>恢复将替换整个资料库，不会合并课程。检查文件不会改变当前资料。</p>
+        <label class="field-label" for="backup-file">选择知页备份（ZIP，最多 512 MB）</label>
+        <input id="backup-file" type="file" accept=".zip,application/zip">
+        <button id="check-backup" class="button secondary" disabled><i data-lucide="scan-line"></i>检查备份</button>
+        <div id="backup-check-result" hidden></div>
+        <div id="backup-confirmation" hidden>
+          <p class="backup-warning">整库替换后，当前课程和学习记录会被备份中的内容替代。程序会先保存当前库的保护备份；保护失败则停止恢复。未确认保存的浏览器输入不在备份中。</p>
+          <label class="backup-confirm-label"><input id="confirm-replacement" type="checkbox"><span>我确认替换整个本机资料库</span></label>
+          <div class="backup-actions">
+            <button id="cancel-restore" class="button secondary"><i data-lucide="x"></i>取消恢复</button>
+            <button id="restore-backup" class="button primary" disabled><i data-lucide="archive-restore"></i>确认恢复整库</button>
+          </div>
+        </div>
+      </section>
+      <p id="backup-status" class="backup-status" role="status" aria-live="polite">所有备份与恢复操作仅在本机完成。</p>
+      <p id="backup-error" class="qa-notice error" role="alert" hidden></p>
+      <div id="backup-restore-result" hidden></div>
+      <p class="backup-location">备份保存位置：<span id="backup-directory">正在读取</span>。下载按钮可另存一份。备份包含原文和作答，未加密，请妥善保存。</p>
+    </div>
+  </dialog>
+</body>
+</html>
+

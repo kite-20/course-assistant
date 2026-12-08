@@ -1,0 +1,2 @@
+"""Local course library."""
+

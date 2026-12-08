@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "course-assistant": {
+      "command": "C:/absolute/path/course-assistant/.venv/Scripts/python.exe",
+      "args": ["C:/absolute/path/course-assistant/run_mcp.py"],
+      "env": {
+        "COURSE_API_URL": "http://127.0.0.1:8766"
+      }
+    }
+  }
+}

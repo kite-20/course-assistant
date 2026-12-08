@@ -1,0 +1,39 @@
+name: course-assistant
+services:
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: course_assistant
+      POSTGRES_USER: course_assistant
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-course_assistant_local}
+    ports:
+      - "127.0.0.1:55439:5432"
+    volumes:
+      - knowledge:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U course_assistant"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8766:8766"
+    environment:
+      RAG_DATABASE_URL: postgresql+psycopg://course_assistant:${POSTGRES_PASSWORD:-course_assistant_local}@postgres:5432/course_assistant
+      RAG_EMBEDDING_MODEL: ${RAG_EMBEDDING_MODEL:-BAAI/bge-small-zh-v1.5}
+      OLLAMA_HOST: http://host.docker.internal:11434
+      COURSE_DATA_DIR: /app/data
+      HF_HOME: /models
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - library:/app/data
+      - models:/models
+    depends_on:
+      postgres:
+        condition: service_healthy
+volumes:
+  knowledge:
+  library:
+  models:
